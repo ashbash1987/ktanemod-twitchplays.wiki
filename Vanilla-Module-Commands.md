@@ -1,16 +1,130 @@
-| Module Name | Commands |
-| -- | -- |
-| Wires  | `!<id> cut <x>`:  |
-| The Button | `!<id> tap`/`!<id> click`/`!<id> press and release`: <br />`!<id> hold`/`!<id> press`: <br />`!<id> release <x>`: |
-| Keypads | `!<id> press <list>`: |
-| Simon Says | `!<id> press <list>`: |
-| Who's on First | `!<id> <x>`: |
-| Memory | `!<id> position <x>`: <br />`!<id> label <x>`: |
-| Morse Code | `!<id> transmit <x>`: |
-| Complicated Wires | `!<id> cut <list>`: |
-| Wire Sequences | `!<id> cut <list>`: <br />`!<id> down`: <br />`!<id> up`: |
-| Mazes | `!<id> move <list>`: |
-| Passwords | `!<id> <x>`: |
-| Venting Gas | `!<id> press y`: <br  />`!<id> press n`: |
-| Capacitor Discharge | `!<id> hold <x>`: |
-| Knobs | `!<id> rotate <x>`: |
+## Normal / Solvable Modules
+<table>
+  <tr>
+    <th width="15%">Module Name</th>
+    <th width="25%">Command</th>
+    <th width="60%">Description</th>
+  </tr>
+  <!-- Wires -->
+  <tr>
+    <td><strong>Wires</strong></td>
+    <td><code>!&lt;id&gt; cut &lt;x&gt;</code></td>
+    <td>Cut wire at position <strong>x</strong></td>
+  </tr>
+  <!-- The Button -->
+  <tr>
+    <td rowspan="3"><strong>The Button</strong></td>
+    <td><code>!&lt;id&gt; tap</code><br><code>!&lt;id&gt; click</code><br><code>!&lt;id&gt; press and release</code></td>
+    <td>Press and immediately release the button</td>
+  </tr>
+  <tr>
+    <td><code>!&lt;id&gt; hold</code></td>
+    <td>Hold the button down</td>
+  </tr>
+  <tr>
+    <td><code>!&lt;id&gt; release &lt;x&gt;</code></td>
+    <td>Release the button with <strong>x</strong> in the displayed time</td>
+  </tr>
+  <!-- Keypads -->
+  <tr>
+    <td><strong>Keypads</strong></td>
+    <td><code>!&lt;id&gt; press &lt;list&gt;</code></td>
+    <td>Press a sequence of buttons in <strong>list</strong>, referenced by their button index<br /><em>Button index is determined as the position on the module first from left to right, then top to bottom, first button being 1.
+i.e. top-left is 1, top-right is 2, bottom-left is 3, bottom-right is 4.</em></td>
+  </tr>
+  <!-- Simon Says -->
+  <tr>
+    <td><strong>Simon Says</strong></td>
+    <td><code>!&lt;id&gt; press &lt;list&gt;</code></td>
+    <td>Press a sequences of buttons in <strong>list</strong>, referenced by their color<br /><em>Colors can be expressed as either their English name (red, blue, green, yellow), or as their initial letter (r, g, b, y).</em></td>
+  </tr>
+  <!-- Who's On First -->
+  <tr>
+    <td><strong>Who's On First</strong></td>
+    <td><code>!&lt;id&gt; &lt;x&gt;</code></td>
+    <td>Press a button with the label that <u>exactly</u> matches <strong>x</strong></td>
+  </tr>
+  <!-- Memory -->
+  <tr>
+    <td rowspan="2"><strong>Memory</strong></td>
+    <td><code>!&lt;id&gt; position &lt;x&gt;</code></td>
+    <td>Press a button in the <strong>x</strong> position</td>
+  </tr>
+  <tr>
+    <td><code>!&lt;id&gt; label &lt;x&gt;</code></td>
+    <td>Press a button labelled as <strong>x</strong></td>
+  </tr>
+  <!-- Morse Code -->
+  <tr>
+    <td><strong>Morse Code</strong></td>
+    <td><code>!&lt;id&gt; transmit &lt;x&gt;</code></td>
+    <td>Transmit at frequency 5.<strong>x</strong> Mhz</td>
+  </tr>
+  <!-- Complicated Wires -->
+  <tr>
+    <td><strong>Complicated Wires</strong></td>
+    <td><code>!&lt;id&gt; cut &lt;list&gt;</code></td>
+    <td>Cut wires in <strong>list</strong>, referenced by their wire index<br /><em>Wire index is determined in order from left to right, first wire being 1; index does not count by the wire slots, but by the existence of wires.</em></td>
+  </tr>
+  <!-- Wire Sequences -->
+  <tr>
+    <td rowspan="3"><strong>Wire Sequences</strong></td>
+    <td><code>!&lt;id&gt; cut &lt;list&gt;</code></td>
+    <td>Cut wires in <strong>list</strong>, reference by their wire index<br /><em>Wires index is determined by the number slot that they are plugged in to.</em></td>
+  </tr>
+  <tr>
+    <td><code>!&lt;id&gt; down</code></td>
+    <td>Move down a panel</td>
+  </tr>
+  <tr>
+    <td><code>!&lt;id&gt; up</code></td>
+    <td>Move up a panel</td>
+  </tr>
+  <!-- Mazes -->
+  <tr>
+    <td><strong>Mazes</strong></td>
+    <td><code>!&lt;id&gt; move &lt;list&gt;</code></td>
+    <td>Navigate the maze with a sequence of movements in <strong>list</strong><br /><em>Maze directions can be expressed as either their English name (up, down, left, right), or as their initial letter (u, d, l, r).</em></td>
+  </tr>
+  <!-- Passwords -->
+  <tr>
+    <td rowspan="2"><strong>Passwords</strong></td>
+    <td><code>!&lt;id&gt; cycle &lt;x&gt;</code></td>
+    <td>Cycle through the character column at index <strong>x</strong><br /><em>Character column index is determined in order from left to right, first column being 1.</em></td>
+  </tr>
+  <tr>
+    <td><code>!&lt;id&gt; &lt;x&gt;</code></td>
+    <td>Try and submit a password <strong>x</strong><br /><em>Submit will not be pressed unless the word can be spelled as specified.</em></td>
+  </tr>
+</table>
+
+## Needy Modules
+<table>
+  <tr>
+    <th width="15%">Module Name</th>
+    <th width="25%">Command</th>
+    <th width="60%">Description</th>
+  </tr>
+  <!-- Venting Gas -->
+  <tr>
+    <td rowspan="2"><strong>Venting Gas</strong></td>
+    <td><code>!&lt;id&gt; y</code></td>
+    <td>Press Y</td>
+  </tr>
+  <tr>
+    <td><code>!&lt;id&gt; n</code></td>
+    <td>Press N</td>
+  </tr>
+  <!-- Capacitor Discharge -->
+  <tr>
+    <td><strong>Capacitor Discharge</strong></td>
+    <td><code>!&lt;id&gt; hold &lt;x&gt;</code></td>
+    <td>Hold the lever for <strong>x</strong> seconds</td>
+  </tr>
+  <!-- Knobs -->
+  <tr>
+    <td><strong>Knobs</strong></td>
+    <td><code>!&lt;id&gt; rotate &lt;x&gt;</code></td>
+    <td>Rotate the knob <strong>x</strong> number of clicks</td>
+  </tr>
+</table>
