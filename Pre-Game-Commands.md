@@ -46,7 +46,7 @@
   </tr>
   <tr>
     <td><code>!freeplay timer &lt;x&gt;</code></td>
-    <td>Sets the timer to <strong>x</strong><br /><em>Timer must be in the form <code>mm:ss</code>. If the timer cannot be set to the desired value, it will be set to the closest value possible.</em></td>
+    <td>Sets the timer to <strong>x</strong><br /><em>Timer must be in the form <code>m:ss</code>. If the timer cannot be set to the desired value, it will be set to the closest value possible.</em></td>
   </tr>
   <tr>
     <td><code>!freeplay needy on</code></td>
