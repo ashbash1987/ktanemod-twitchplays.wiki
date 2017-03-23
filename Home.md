@@ -1,1 +1,1 @@
-Welcome to the ktanemod-twitchplays wiki!
+![Twitch Plays: Keep Talking and Nobody Explodes](http://twitchplaysktane.me/android-chrome-192x192.png)
