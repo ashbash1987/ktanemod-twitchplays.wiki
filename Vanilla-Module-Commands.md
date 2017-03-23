@@ -1,3 +1,25 @@
+Each module will have an associated ID, noted by a message-box flyout adjacent to the module. Where a command starts out of the form `!<id>`, replace `<id>` with the ID of the module.
+
+## Common Module Commands
+<table>
+  <tr>
+    <th width="30%">Command</th>
+    <th width="70%">Description</th>
+  </tr>
+  <tr>
+    <td><code>!&lt;id&gt; show</code></td>
+    <td>Focus on a specific module on the bomb
+  </tr>
+  <tr>
+    <td><code>!cancel</code></td>
+    <td>Cancels the current active command if the command is taking a long time to process
+  </tr>
+  <tr>
+    <td><code>!stop</code></td>
+    <td>Stops all queued commands from being processed and also cancels the current active command
+  </tr>
+</table>
+
 ## Normal / Solvable Modules
 <table>
   <tr>
