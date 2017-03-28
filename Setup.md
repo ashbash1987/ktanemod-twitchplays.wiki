@@ -10,7 +10,7 @@ _&lt;TODO&gt;_
 ## Configuration
 Initially launch *KTaNE* with mods enabled. This will generate a template mod settings JSON file for *TP:KTaNE* in the user-data folder for *KTaNE*. Close *KTaNE* and open up the mod settings file.
 
-On Windows, this is located at:
+On Windows, this is located at:<br />
 `%appdata%/../LocalLow/Steel Crate Games/Keep Talking and Nobody Explodes/Modsettings/twitchplays.txt`
 
 _&lt;TODO&gt;_
