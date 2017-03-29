@@ -1,4 +1,4 @@
-## Installing TP:KTaNE
+## Installing *TP:KTaNE*
 Ensure that you the version of *Keep Talking and Nobody Explodes* you are running is at least v1.2; any version of *KTaNE* below this will not be able to run mods. (Also, note that certain platforms will not have mod support at all, due to platform-specific constraints; if your platform cannot run Steam applications, then it is likely that version of *KTaNE* will not support mods).
 
 ### Steam Installation
