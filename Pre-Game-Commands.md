@@ -17,10 +17,6 @@
     <td>Move the active selection up or down, using a list of either <code>up</code>/<code>u</code> or <code>down</code>/<code>d</code>.</td>
   </tr>
   <tr>
-    <td><code>!binder up</code></td>
-    <td>Move the active selection up</td>
-  </tr>
-  <tr>
     <td><code>!binder select</code></td>
     <td>Clicks the active selection</td>
   </tr>
