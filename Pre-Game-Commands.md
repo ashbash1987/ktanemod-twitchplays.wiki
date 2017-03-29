@@ -13,8 +13,8 @@
     <td>Put the binder down</td>
   </tr>
   <tr>
-    <td><code>!binder down</code></td>
-    <td>Move the active selection down</td>
+    <td><code>!binder &lt;list&gt;</code></td>
+    <td>Move the active selection up or down, using a list of either <code>up</code>/<code>u</code> or <code>down</code>/<code>d</code>.</td>
   </tr>
   <tr>
     <td><code>!binder up</code></td>
@@ -45,7 +45,7 @@
     <td>Sets the number of modules to <strong>x</strong><br /><em>If the module count cannot be set to the desired value, it will be set to the closest value possible.</em></td>
   </tr>
   <tr>
-    <td><code>!freeplay timer &lt;x&gt;</code></td>
+    <td><code>!freeplay timer &lt;x&gt;</code><br /><code>!freeplay time &lt;x&gt;</code></td>
     <td>Sets the timer to <strong>x</strong><br /><em>Timer must be in the form <code>m:ss</code>. If the timer cannot be set to the desired value, it will be set to the closest value possible.</em></td>
   </tr>
   <tr>
