@@ -2,7 +2,7 @@
 Ensure that you the version of *Keep Talking and Nobody Explodes* you are running is at least v1.2; any version of *KTaNE* below this will not be able to run mods. (Also, note that certain platforms will not have mod support at all, due to platform-specific constraints; if your platform cannot run Steam applications, then it is likely that version of *KTaNE* will not support mods).
 
 ### Steam Installation
-Go-to http://steamcommunity.com/sharedfiles/filedetails/?id=xxx to subscribe to the Twitch Plays mod. This will download the mod automatically for you, and will continue to download updates for the mod when updates are released.
+Go-to http://steamcommunity.com/sharedfiles/filedetails/?id=894079739 to subscribe to the Twitch Plays mod. This will download the mod automatically for you, and will continue to download updates for the mod when updates are released.
 
 ### Non-Steam Installation
 Go-to https://github.com/ashbash1987/ktanemod-twitchplays/releases and download the latest release for the module.
