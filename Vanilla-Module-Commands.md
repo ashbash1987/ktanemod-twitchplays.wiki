@@ -130,11 +130,11 @@ i.e. top-left is 1, top-right is 2, bottom-left is 3, bottom-right is 4.</em></t
   <!-- Venting Gas -->
   <tr>
     <td rowspan="2"><strong>Venting Gas</strong></td>
-    <td><code>!&lt;id&gt; y</code></td>
+    <td><code>!&lt;id&gt; y</code><br /><code>!&lt;id&gt; yes</code><br /><code>!&lt;id&gt; press y</code><br /><code>!&lt;id&gt; press yes</code></td>
     <td>Press Y</td>
   </tr>
   <tr>
-    <td><code>!&lt;id&gt; n</code></td>
+    <td><code>!&lt;id&gt; n</code><br /><code>!&lt;id&gt; no</code><br /><code>!&lt;id&gt; press n</code><br /><code>!&lt;id&gt; press no</code></td>
     <td>Press N</td>
   </tr>
   <!-- Capacitor Discharge -->
