@@ -18,11 +18,11 @@ On Windows, this is located at:<br />
 The file should look a little like this:
 
     {
-        "AuthToken": "",
-        "UserName": "",
-        "ChannelName": "",
-        "Server": "irc.twitch.tv",
-        "Port": 6667
+        "authToken": "",
+        "userName": "",
+        "channelName": "",
+        "serverName": "irc.twitch.tv",
+        "serverPort": 6667
     }
 
 Change the fields with the appropriate information for your Twitch user and channel. To get your AuthToken, go to https://twitchapps.com/tmi/ to generate a valid OAuth token. **DO NOT** share this OAuth token with anyone else, as it is essentially a password to that Twitch account.
