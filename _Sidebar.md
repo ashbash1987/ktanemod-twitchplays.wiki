@@ -12,3 +12,4 @@
     * [[Normal Modules|Vanilla-Module-Commands#normal--solvable-modules]]
     * [[Needy Modules|Vanilla-Module-Commands#needy-modules]]
 * [[Post-Game Commands]]
+* [[Miscellaneous Commands]]
