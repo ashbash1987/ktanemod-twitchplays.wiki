@@ -11,5 +11,6 @@
     * [[Common Module Commands|Vanilla-Module-Commands#common-module-commands]]
     * [[Normal Modules|Vanilla-Module-Commands#normal--solvable-modules]]
     * [[Needy Modules|Vanilla-Module-Commands#needy-modules]]
+* [[Mod Module Commands]]
 * [[Post-Game Commands]]
 * [[Miscellaneous Commands]]
