@@ -25,7 +25,7 @@ The file should look a little like this:
         "serverPort": 6667
     }
 
-Change the fields with the appropriate information for your Twitch user and channel. To get your AuthToken, go to https://twitchapps.com/tmi/ to generate a valid OAuth token. **DO NOT** share this OAuth token with anyone else, as it is essentially a password to that Twitch account.
+Change the fields with the appropriate information for your Twitch user and channel. To get your AuthToken, go to https://twitchapps.com/tmi/ to generate a valid OAuth token. **DO NOT** share this OAuth token with anyone else, as it is essentially a password to that Twitch account. Also note that the value you enter for `channelName` will need to be all lower-case.
 
 Once you have changed this configuration file and saved the changes, launch up *KTaNE* again, enable mods, and *TP:KTaNE* should then initialise and connect to the designated Twitch Chat channel.
 
