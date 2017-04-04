@@ -14,3 +14,6 @@
 * [[Mod Module Commands]]
 * [[Post-Game Commands]]
 * [[Miscellaneous Commands]]
+
+## Additional Resources
+* [[External Mod Module Support]]
