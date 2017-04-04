@@ -1,0 +1,41 @@
+The experimental branch [feature-tpapi](https://github.com/ashbash1987/ktanemod-twitchplays/tree/feature-tpapi) contains functionality to allow mod modules to provide command response directly from within their own module code, without having to write a command response class in *Twitch Plays*. There are currently two options available for providing the interaction: a simple way and a more complex way.
+
+## Easy/Simple Option
+This option is useful for issuing a simple sequence of `KMSelectable` object interactions, like in *Keypad*. The method should have the exact signature declared below (can be either public or non-public, but must be non-static):
+
+    KMSelectable[] ProcessCommand(string command)
+    {
+    }
+
+Depending on the value of the command, return back either:
+* an array of `KMSelectable` objects to interact with, in the order they should be interacted with
+* `null`, to indicate that nothing should happen (i.e. ignore the command)
+
+If at any point a `KMSelectable` interaction will cause a strike, *Twitch Plays* will stop execution of the given `KMSelectable` objects mid-way automatically; you don't have to worry about this in your implementation. Also note that this method will not be invoked if the module is solved either.
+
+**Do not** implement this option if:
+* You have to hold down on an interaction (like in *The Button*)
+* Buttons have to be pressed in a time-critical manner (like *Light Cycle*, *Crazy Talk*, *Color Flash*)
+* The module has a delay between the `KMSelectable` interaction and a strike/solve being awarded (like *Two Bits*, *Cheap Checkout*, *Simon Screams*)
+
+## Advanced Option
+This option allows for full flexibility of interaction, by asking you to implement a coroutine-like method. If you don't know how to write coroutines in Unity, I recommend reading up on the [Unity documentation](https://docs.unity3d.com/Manual/Coroutines.html) to better understand how coroutines work. The method should have the exact signature declared below (can be either public or non-public, but must be non-static):
+
+    IEnumerator ProcessCommand(string command)
+    {
+    }
+
+This implementation option will allow you to do the following:
+* `yield break;` without `yield return`-ing something, to denote that nothing should happen (i.e. ignore the command)
+* Wait for seconds using `yield return new WaitForSeconds(__);`
+* Wait for the next frame using `yield return null;`
+* A `KMSelectable` object to interact with; *Twitch Plays* will hold down the interaction of this object until the **same** `KMSelectable` object is yielded again, either by this command or a subsequent command
+* A string to denote special cases like the following:
+    * `"strike"` indicates that this command will cause a strike at some later point; all this does is tell *Twitch Plays* to attribute the strike to the author of this command
+    * `"solve"` indicates that this command will solve the module at some later point; all this does is tell *Twitch Plays* to attribute the solve to the author of this command
+
+You could also interact directly with your own `KMSelectable` objects without passing them through to *Twitch Plays*.
+
+Be aware that the coroutine should `yield return` something if the command given is valid and should interact with the module in some way; doing nothing may cause *Twitch Plays* to misinterpret the response as an *ignore command* response. You can `yield return` anything you want to achieve this, so long as it isn't a special case like above.
+
+Also, be aware that *Twitch Plays* plays the commands out in a single-queue and doesn't dispatch the actions simultaneously. To this fact, ensure that your command response doesn't halt the coroutine excessively, unless the module's design explicitly infers this style of behaviour (like releasing a button on a specific condition).
