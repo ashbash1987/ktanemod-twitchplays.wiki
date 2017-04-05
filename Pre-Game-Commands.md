@@ -61,6 +61,14 @@
     <td>Sets the hardcore switch to the off position</td>
   </tr>
   <tr>
+    <td><code>!freeplay mods only on</code></td>
+    <td>Sets the mods only switch to the on position (if available)</td>
+  </tr>
+  <tr>
+    <td><code>!freeplay mods only off</code></td>
+    <td>Sets the mods only switch to the off position (if available)</td>
+  </tr>
+  <tr>
     <td><code>!freeplay start</code></td>
     <td>Starts the freeplay bomb</td>
   </tr>
