@@ -6,11 +6,10 @@
     <th width="25%">Command</th>
     <th width="60%">Description</th>
   </tr>
-<!-- Example block for reference
   <tr>
-    <td><strong>Example Module</strong></td>
-    <td><code>!&lt;id&gt; mycommand</code></td>
-    <td>Does something on the module</td>
+    <td><strong>Hexamaze</strong></td>
+    <td><code>!&lt;id&gt; move &lt;moves&gt;</code></td>
+    <td>Performs a sequence of moves, separated by spaces. Acceptable names for the directions are cardinal (<code>nw</code>, <code>n</code>, <code>ne</code>, <code>se</code>, <code>s</code>, <code>sw</code>), clockface (<code>10</code>, <code>12</code>, <code>2</code>, <code>4</code>, <code>6</code>, <code>8</code>) and English (<code>upleft</code>/<code>leftup</code>, <code>up</code>, <code>upright</code>/<code>rightup</code>, <code>downright</code>/<code>rightdown</code>, <code>down</code>, <code>downleft</code>/<code>leftdown</code>).</td>
   </tr>
--->
+
 </table>
