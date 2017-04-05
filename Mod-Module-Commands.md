@@ -48,15 +48,6 @@
     <td>Press a sequence of buttons in <strong>list</strong>, referenced by their button index<br />Buttons are numbered 1 through 8, with the top-most being 1 and each successive number going clockwise (top-right is 2, right is 3, etc.).</td>
   </tr>
   <tr>
-    <td style='white-space: nowrap' rowspan='2'><strong>Silly Slots</strong></td>
-    <td style='white-space: nowrap'><code>!&lt;id&gt; keep</code></td>
-    <td>Keeps the slots</td>
-  </tr>
-  <tr>
-    <td style='white-space: nowrap'><code>!&lt;id&gt; pull</code></td>
-    <td>Pulls the slots</td>
-  </tr>
-  <tr>
     <td style='white-space: nowrap' rowspan='3'><strong>Safety Safe</strong></td>
     <td style='white-space: nowrap'><code>!&lt;id&gt; &lt;dial&gt; &lt;amount&gt;</code></td>
     <td>Turns the given dial the given number of times.<br>
@@ -69,6 +60,20 @@
   <tr>
     <td style='white-space: nowrap'><code>!&lt;id&gt; submit</code></td>
     <td>Pulls the lever.</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap' rowspan='2'><strong>Silly Slots</strong></td>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; keep</code></td>
+    <td>Keeps the slots</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; pull</code></td>
+    <td>Pulls the slots</td>
+  </tr>
+  <tr>
+    <td><strong>Simon States</strong></td>
+    <td><code>!&lt;id&gt; press &lt;list&gt;</code></td>
+    <td>Press a sequences of buttons in <strong>list</strong>, referenced by their color<br /><em>Colors can be expressed as either their English name (red, blue, green, yellow), or as their initial letter (r, g, b, y).</em></td>
   </tr>
   <tr>
     <td style='white-space: nowrap' rowspan='4'><strong>Square Button</strong></td>
