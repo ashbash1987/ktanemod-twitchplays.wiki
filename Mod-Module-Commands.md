@@ -20,11 +20,11 @@
     <td>Uses the Torpedo tool on a set of coordinates, separated by spaces.</td>
   </tr>
   <tr>
-    <td style='white-space: nowrap'><code>!&lt;id&gt; row &lt;numbers&gt;</code>/td>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; row &lt;numbers&gt;</code></td>
     <td>Fills a set of rows with water. The rows are specified as numbers (1–5).</td>
   </tr>
   <tr>
-    <td style='white-space: nowrap'><code>!&lt;id&gt; col &lt;letters&gt;</code>/td>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; col &lt;letters&gt;</code></td>
     <td>Fills a set of columns with water. The columns are specified as letters (A–E).</td>
   </tr>
   <tr>
