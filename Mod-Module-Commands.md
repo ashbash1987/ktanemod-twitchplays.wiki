@@ -48,6 +48,15 @@
     <td>Press a sequence of buttons in <strong>list</strong>, referenced by their button index<br />Buttons are numbered 1 through 8, with the top-most being 1 and each successive number going clockwise (top-right is 2, right is 3, etc.).</td>
   </tr>
   <tr>
+    <td style='white-space: nowrap' rowspan='2'><strong>Silly Slots</strong></td>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; keep</code></td>
+    <td>Keeps the slots</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; pull</code></td>
+    <td>Pulls the slots</td>
+  </tr>
+  <tr>
     <td style='white-space: nowrap' rowspan='4'><strong>Square Button</strong></td>
     <td style='white-space: nowrap'><code>!&lt;id&gt; tap</code><br><code>!&lt;id&gt; click</code></td>
     <td>Presses and immediately releases the button.</td>
