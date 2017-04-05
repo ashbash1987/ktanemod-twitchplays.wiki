@@ -28,6 +28,11 @@
     <td>Fills a set of columns with water. The columns are specified as letters (A–E).</td>
   </tr>
   <tr>
+    <td style='white-space: nowrap'><strong>Forget Me Not</strong></td>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; press &lt;list&gt;</code></td>
+    <td>Enters the provided sequence of digits.</td>
+  </tr>
+  <tr>
     <td style='white-space: nowrap'><strong>Hexamaze</strong></td>
     <td style='white-space: nowrap'><code>!&lt;id&gt; move &lt;moves&gt;</code></td>
     <td>Performs a sequence of moves, separated by spaces. Acceptable names for the directions are:<ul><li>cardinal: <code>nw</code>, <code>n</code>, <code>ne</code>, <code>se</code>, <code>s</code>, <code>sw</code><li>clockface: <code>10</code>, <code>12</code>, <code>2</code>, <code>4</code>, <code>6</code>, <code>8</code><li>English: <code>upleft</code>/<code>leftup</code>, <code>up</code>, <code>upright</code>/<code>rightup</code>, <code>downright</code>/<code>rightdown</code>, <code>down</code>, <code>downleft</code>/<code>leftdown</code></ul></td>
@@ -36,5 +41,27 @@
     <td style='white-space: nowrap'><strong>Light Cycle</strong></td>
     <td style='white-space: nowrap'><code>!&lt;id&gt; &lt;colors&gt;</code></td>
     <td>Pushes the button when the specified colors light up. Colors must be specified as single-letter abbreviations (<code>r</code>, <code>y</code>, <code>g</code>, <code>b</code>, <code>m</code>, <code>w</code>).</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><strong>Round Keypad</strong></td>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; press &lt;list&gt;</code></td>
+    <td>Press a sequence of buttons in <strong>list</strong>, referenced by their button index<br />Buttons are numbered 1 through 8, with the top-most being 1 and each successive number going clockwise (top-right is 2, right is 3, etc.).</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap' rowspan='4'><strong>Square Button</strong></td>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; tap</code><br><code>!&lt;id&gt; click</code></td>
+    <td>Presses and immediately releases the button.</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; tap &lt;time&gt;</code><br><code>!&lt;id&gt; click &lt;time&gt;</code></td>
+    <td>Presses and immediately releases the button at the specified time(s).<br><b>Time</b> is a list of either number of seconds remaining (such as <code>!1 tap 300</code>) or formatted timed (such as <code>!1 tap 2:15</code).</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; hold</code></td>
+    <td>Holds the button down.</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; release &lt;time&gt;</code></td>
+    <td>Releases the button at the specified time(s).</td>
   </tr>
 </table>
