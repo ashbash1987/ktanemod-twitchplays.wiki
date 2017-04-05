@@ -39,3 +39,79 @@ You could also interact directly with your own `KMSelectable` objects without pa
 Be aware that the coroutine should `yield return` something if the command given is valid and should interact with the module in some way; doing nothing may cause *Twitch Plays* to misinterpret the response as an *ignore command* response. You can `yield return` anything you want to achieve this, so long as it isn't a special case like above.
 
 Also, be aware that *Twitch Plays* plays the commands out in a single-queue and doesn't dispatch the actions simultaneously. To this fact, ensure that your command response doesn't halt the coroutine excessively, unless the module's design explicitly infers this style of behaviour (like releasing a button on a specific condition).
+
+## Examples
+
+### Easy/Simple Option
+*Semaphore* test code:
+
+    public KMSelectable[] ProcessTwitchCommand(string command)
+    {
+        if (command.Equals("press left", StringComparison.InvariantCultureIgnoreCase) ||
+            command.Equals("move left", StringComparison.InvariantCultureIgnoreCase))
+        {
+            return new KMSelectable[] { PreviousButton };
+        }
+        else if (command.Equals("press right", StringComparison.InvariantCultureIgnoreCase) ||
+            command.Equals("move right", StringComparison.InvariantCultureIgnoreCase))
+        {
+            return new KMSelectable[] { NextButton };
+        }
+        else if (command.Equals("press ok", StringComparison.InvariantCultureIgnoreCase))
+        {
+            return new KMSelectable[] { OKButton };
+        }
+
+        return null;
+    }
+
+### Advanced Option
+*Colour Flash* test code:
+
+    public IEnumerator ProcessTwitchCommand(string command)
+    {
+        Match modulesMatch = Regex.Match(command, "^press (yes|no|y|n) ([1-8]|any)$", RegexOptions.IgnoreCase);
+        if (!modulesMatch.Success)
+        {
+            yield break;
+        }
+
+        KMSelectable buttonSelectable = null;
+
+        string buttonName = modulesMatch.Groups[1].Value;
+        if (buttonName.Equals("yes", StringComparison.InvariantCultureIgnoreCase) || buttonName.Equals("y", StringComparison.InvariantCultureIgnoreCase))
+        {
+            buttonSelectable = ButtonYes.KMSelectable;
+        }
+        else if (buttonName.Equals("no", StringComparison.InvariantCultureIgnoreCase) || buttonName.Equals("n", StringComparison.InvariantCultureIgnoreCase))
+        {
+            buttonSelectable = ButtonNo.KMSelectable;
+        }
+
+        if (buttonSelectable == null)
+        {
+            yield break;
+        }
+
+        string position = modulesMatch.Groups[2].Value;
+        int positionIndex = int.MinValue;
+
+        if (int.TryParse(position, out positionIndex))
+        {
+            positionIndex--;
+            while (positionIndex != _currentColourSequenceIndex)
+            {
+                yield return new WaitForSeconds(0.1f);
+            }
+
+            yield return buttonSelectable;
+            yield return new WaitForSeconds(0.1f);
+            yield return buttonSelectable;
+        }
+        else if (position.Equals("any", StringComparison.InvariantCultureIgnoreCase))
+        {
+            yield return buttonSelectable;
+            yield return new WaitForSeconds(0.1f);
+            yield return buttonSelectable;
+        }
+    }
