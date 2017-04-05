@@ -32,5 +32,9 @@
     <td style='white-space: nowrap'><code>!&lt;id&gt; move &lt;moves&gt;</code></td>
     <td>Performs a sequence of moves, separated by spaces. Acceptable names for the directions are:<ul><li>cardinal: <code>nw</code>, <code>n</code>, <code>ne</code>, <code>se</code>, <code>s</code>, <code>sw</code><li>clockface: <code>10</code>, <code>12</code>, <code>2</code>, <code>4</code>, <code>6</code>, <code>8</code><li>English: <code>upleft</code>/<code>leftup</code>, <code>up</code>, <code>upright</code>/<code>rightup</code>, <code>downright</code>/<code>rightdown</code>, <code>down</code>, <code>downleft</code>/<code>leftdown</code></ul></td>
   </tr>
-
+  <tr>
+    <td style='white-space: nowrap'><strong>Light Cycle</strong></td>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; &lt;colors&gt;</code></td>
+    <td>Pushes the button when the specified colors light up. Colors must be specified as single-letter abbreviations (<code>r</code>, <code>y</code>, <code>g</code>, <code>b</code>, <code>m</code>, <code>w</code>).</td>
+  </tr>
 </table>
