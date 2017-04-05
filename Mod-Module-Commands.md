@@ -64,4 +64,13 @@
     <td style='white-space: nowrap'><code>!&lt;id&gt; release &lt;time&gt;</code></td>
     <td>Releases the button at the specified time(s).</td>
   </tr>
+  <tr>
+    <td style='white-space: nowrap' rowspan='2'><strong>Two Bits</strong></td>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; query &lt;code&gt;</td>
+    <td>Queries the Two letter code</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; submit &lt;code&gt;</td>
+    <td>Queries the Two letter code</td>
+  </tr>
 </table>
