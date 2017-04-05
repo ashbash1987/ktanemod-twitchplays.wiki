@@ -57,6 +57,20 @@
     <td>Pulls the slots</td>
   </tr>
   <tr>
+    <td style='white-space: nowrap' rowspan='3'><strong>Safety Safe</strong></td>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; &lt;dial&gt; &lt;amount&gt;</code></td>
+    <td>Turns the given dial the given number of times.<br>
+        <b>Dial</b> can be one of the following: <code>TL</code> <code>TM</code> <code>TR</code> <code>BL</code> <code>BM</code> <code>BR</code></td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; &lt;dial1&gt; &lt;dial2&gt; &lt;dial3&gt; &lt;dial4&gt; &lt;dial5&gt; &lt;dial6&gt;</td>
+    <td>Turns every dial the given number of times.</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; submit</code></td>
+    <td>Pulls the lever.</td>
+  </tr>
+  <tr>
     <td style='white-space: nowrap' rowspan='4'><strong>Square Button</strong></td>
     <td style='white-space: nowrap'><code>!&lt;id&gt; tap</code><br><code>!&lt;id&gt; click</code></td>
     <td>Presses and immediately releases the button.</td>
