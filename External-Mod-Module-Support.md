@@ -3,7 +3,7 @@ The experimental branch [feature-tpapi](https://github.com/ashbash1987/ktanemod-
 ## Easy/Simple Option
 This option is useful for issuing a simple sequence of `KMSelectable` object interactions, like in *Keypad*. The method should have the exact signature declared below (can be either public or non-public, but must be non-static):
 
-    KMSelectable[] ProcessCommand(string command)
+    KMSelectable[] ProcessTwitchCommand(string command)
     {
     }
 
@@ -21,7 +21,7 @@ If at any point a `KMSelectable` interaction will cause a strike, *Twitch Plays*
 ## Advanced Option
 This option allows for full flexibility of interaction, by asking you to implement a coroutine-like method. If you don't know how to write coroutines in Unity, I recommend reading up on the [Unity documentation](https://docs.unity3d.com/Manual/Coroutines.html) to better understand how coroutines work. The method should have the exact signature declared below (can be either public or non-public, but must be non-static):
 
-    IEnumerator ProcessCommand(string command)
+    IEnumerator ProcessTwitchCommand(string command)
     {
     }
 
