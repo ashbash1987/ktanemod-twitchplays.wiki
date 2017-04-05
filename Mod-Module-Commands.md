@@ -7,8 +7,29 @@
     <th width="60%">Description</th>
   </tr>
   <tr>
-    <td><strong>Hexamaze</strong></td>
-    <td><code>!&lt;id&gt; move &lt;moves&gt;</code></td>
+    <td style='white-space: nowrap' rowspan='5'><strong>Battleship</strong></td>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; radar &lt;coordinates&gt;</code><br><code>!&lt;id&gt; scan &lt;coordinates&gt;</code></td>
+    <td>Uses the Radar tool on a set of coordinates, separated by spaces.</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; miss &lt;coordinates&gt;</code><br><code>!&lt;id&gt; water &lt;coordinates&gt;</code></td>
+    <td>Uses the Water tool on a set of coordinates, separated by spaces.</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; hit &lt;coordinates&gt;</code><br><code>!&lt;id&gt; torpedo &lt;coordinates&gt;</code></td>
+    <td>Uses the Torpedo tool on a set of coordinates, separated by spaces.</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; row &lt;numbers&gt;</code>/td>
+    <td>Fills a set of rows with water. The rows are specified as numbers (1–5).</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; col &lt;letters&gt;</code>/td>
+    <td>Fills a set of columns with water. The columns are specified as letters (A–E).</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><strong>Hexamaze</strong></td>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; move &lt;moves&gt;</code></td>
     <td>Performs a sequence of moves, separated by spaces. Acceptable names for the directions are:<ul><li>cardinal: <code>nw</code>, <code>n</code>, <code>ne</code>, <code>se</code>, <code>s</code>, <code>sw</code><li>clockface: <code>10</code>, <code>12</code>, <code>2</code>, <code>4</code>, <code>6</code>, <code>8</code><li>English: <code>upleft</code>/<code>leftup</code>, <code>up</code>, <code>upright</code>/<code>rightup</code>, <code>downright</code>/<code>rightdown</code>, <code>down</code>, <code>downleft</code>/<code>leftdown</code></ul></td>
   </tr>
 
