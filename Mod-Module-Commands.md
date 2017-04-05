@@ -80,6 +80,6 @@
   </tr>
   <tr>
     <td style='white-space: nowrap'><code>!&lt;id&gt; submit &lt;code&gt;</td>
-    <td>Queries the Two letter code</td>
+    <td>Submits the Two letter code</td>
   </tr>
 </table>
