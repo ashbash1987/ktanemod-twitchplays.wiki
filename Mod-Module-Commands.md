@@ -33,6 +33,15 @@
     <td>Enters the provided sequence of digits.</td>
   </tr>
   <tr>
+    <td style='white-space: nowrap' rowspan='2'><strong>Friendship</strong></td>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; cycle</code></td>
+    <td>Cycles through the seven available Elements of Harmony by pressing the Down button 7 times slowly.</td>
+  </tr>
+  <tr>
+    <td style='white-space: nowrap'><code>!&lt;id&gt; up|down|submit</code></td>
+    <td>Presses a sequence of buttons, separated by spaces (e.g. <code>!&lt;id&gt; down down down submit</code>).</td>
+  </tr>
+  <tr>
     <td style='white-space: nowrap'><strong>Hexamaze</strong></td>
     <td style='white-space: nowrap'><code>!&lt;id&gt; move &lt;moves&gt;</code></td>
     <td>Performs a sequence of moves, separated by spaces. Acceptable names for the directions are:<ul><li>cardinal: <code>nw</code>, <code>n</code>, <code>ne</code>, <code>se</code>, <code>s</code>, <code>sw</code><li>clockface: <code>10</code>, <code>12</code>, <code>2</code>, <code>4</code>, <code>6</code>, <code>8</code><li>English: <code>upleft</code>/<code>leftup</code>, <code>up</code>, <code>upright</code>/<code>rightup</code>, <code>downright</code>/<code>rightdown</code>, <code>down</code>, <code>downleft</code>/<code>leftdown</code></ul></td>
