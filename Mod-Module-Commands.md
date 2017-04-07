@@ -1,4 +1,4 @@
-This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>![id]</code>, where <code>[id]</code> is a numeric ID identifying the module.
+This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>!</code> plus a numeric ID identifying the module, for example: <code>!47 submit</code>.
 
 ## Adjacent Letters
 > <dl>
