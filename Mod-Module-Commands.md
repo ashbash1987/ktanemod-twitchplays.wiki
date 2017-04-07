@@ -14,6 +14,15 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Fills a set of columns with water. The columns are specified as letters (A–E).</dd>
 > </dl>
 
+## Colored Squares
+> <dl>
+>     <dt><code>[color]</code></dt>
+>     <dd>Presses every button of the specified color.</dd>
+>     <dt><code>col</code> or <code>column</code></dt>
+>     <dd>Presses every non-white button in the first column that has any non-white buttons.</dd>
+>     <dt><code>row</code></dt>
+>     <dd>Presses every non-white button in the first row that has any non-white buttons.</dd>
+> </dl>
 ## Follow the Leader
 > <dl>
 >     <dt><code>cut [wires]</code></dt>
