@@ -17,7 +17,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 ## Colored Squares
 > <dl>
 >     <dt><code>[color]</code></dt>
->     <dd>Presses every button of the specified color.<br>Accepted colors are: <code>white</code>, <code>red</code>, <code>blue</code>, <code>green</code>, <code>yellow</code>, <code>magenta</code></dd>
+>     <dd>Presses every button of the specified color.<br>Accepted colors are: <code>white</code>, <code>red</code>, <code>blue</code>, <code>green</code>, <code>yellow</code>, <code>magenta</code>.</dd>
 >     <dt><code>col</code> or <code>column</code></dt>
 >     <dd>Presses every non-white button in the first column that has any non-white buttons.</dd>
 >     <dt><code>row</code></dt>
