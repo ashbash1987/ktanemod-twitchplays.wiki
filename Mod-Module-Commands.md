@@ -60,7 +60,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 > **In Round 1 (Egyptian Hieroglyphs):**
 > <dl>
 >     <dt><code>[hieroglyph]</dt>
->     <dd>Pushes the button with the specified Egyptian hieroglyph on it.<br>Acceptable hieroglyph are: <code>Two Reeds</code>, <code>Lion</code>, <code>Twisted Flax </code>, <code>Horned Viper</code>, <code>Water</code>, <code>Eye of Horus </code>.</dd>
+>     <dd>Pushes the button with the specified Egyptian hieroglyph on it.<br>Acceptable hieroglyph are: <code>Two Reeds</code>, <code>Lion</code>, <code>Twisted Flax</code>, <code>Horned Viper</code>, <code>Water</code>, <code>Eye of Horus</code>.</dd>
 >     <dt><code>[button]</dt>
 >     <dd>Pushes the button in the specified location.<br>Acceptable locations are: <code>tl</code>, <code>lt</code>, <code>tm</code>, <code>tc</code>, <code>mt</code>, <code>ct</code>, <code>tr</code>, <code>rt</code>, <code>bl</code>, <code>lb</code>, <code>bm</code>, <code>bc</code>, <code>mb</code>, <code>cb</code>, <code>br</code>, <code>rb</code> (where <code>t</code> = top, <code>b</code> = bottom, <code>l</code> = left, <code>r</code> = right, <code>m</code>/<code>c</code> = middle/center/centre); the same but fully written out (e.g. <code>topleft</code>, <code>bottomcentre</code>, etc.); or a number, where <code>1</code> = top left and <code>6</code> = bottom right.</dd>
 > </dl>
