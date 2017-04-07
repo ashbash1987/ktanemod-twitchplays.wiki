@@ -55,7 +55,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 ## Safety Safe
 > <dl>
 >     <dt><code>[dial] [amount]</code></dt>
->     <dd>Turns the given dial the given number of times.<br><code>[dial]</code> can be one of the following: <code>TL</code> <code>TM</code> <code>TR</code> <code>BL</code> <code>BM</code> <code>BR</code></dd>
+>     <dd>Turns the given dial the given number of times.<br><code>[dial]</code> can be one of the following: <code>TL</code> <code>TM</code> <code>TR</code> <code>BL</code> <code>BM</code> <code>BR</code>.</dd>
 >     <dt><code>[dial1] [dial2] [dial3] [dial4] [dial5] [dial6]</dt>
 >     <dd>Turns every dial the given number of times.</dd>
 >     <dt><code>submit</code></dt>
@@ -65,9 +65,9 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 ## Silly Slots
 > <dl>
 >     <dt><code>keep</code></dt>
->     <dd>Keeps the slots</dd>
+>     <dd>Keeps the slots.</dd>
 >     <dt><code>pull</code></dt>
->     <dd>Pulls the slots</dd>
+>     <dd>Pulls the slots.</dd>
 > </dl>
 
 ## Simon States
@@ -81,7 +81,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dt><code>tap</code><br><code>click</code></dt>
 >     <dd>Presses and immediately releases the button.</dd>
 >     <dt><code>tap [time]</code><br><code>click [time]</code></dt>
->     <dd>Presses and immediately releases the button at the specified time(s).<br>Time is a list of either number of seconds remaining (such as <code>!1 tap 300</code>) or formatted time (such as <code>!1 tap 2:15</code).)</dd>
+>     <dd>Presses and immediately releases the button at the specified time(s).<br>Time is a list of either number of seconds remaining (such as <code>!1 tap 300</code>) or formatted time (such as <code>!1 tap 2:15</code).</dd>
 >     <dt><code>hold</code></dt>
 >     <dd>Holds the button down.</dd>
 >     <dt><code>release [time]</code></dt>
@@ -102,7 +102,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 ## Two Bits
 > <dl>
 >     <dt><code>query [code]</dt>
->     <dd>Queries the Two letter code</dd>
+>     <dd>Queries the two-letter code.</dd>
 >     <dt><code>submit [code]</dt>
->     <dd>Submits the Two letter code</dd>
+>     <dd>Submits the two-letter code.</dd>
 > </dl>
