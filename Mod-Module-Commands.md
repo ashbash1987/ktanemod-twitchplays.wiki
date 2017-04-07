@@ -106,7 +106,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 ## Simon States
 > <dl>
 >     <dt><code>press [list]</code></dt>
->     <dd>Presses a sequence of buttons in <strong>list</strong>, referenced by their color.<br>Colors can be expressed as either their English name (<code>red</code>, <code>blue</code>, <code>green</code>, <code>yellow</code>), or as their initial letter (<code>r</code>, <code>g</code>, <code>b</code>, <code>y</code>).</dd>
+>     <dd>Presses a sequence of buttons in <code>[list]</code>, referenced by their color.<br>Colors can be expressed as either their English name (<code>red</code>, <code>blue</code>, <code>green</code>, <code>yellow</code>), or as their initial letter (<code>r</code>, <code>g</code>, <code>b</code>, <code>y</code>).</dd>
 > </dl>
 
 ## Square Button
@@ -114,7 +114,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dt><code>tap</code><br><code>click</code></dt>
 >     <dd>Presses and immediately releases the button.</dd>
 >     <dt><code>tap [time]</code><br><code>click [time]</code></dt>
->     <dd>Presses and immediately releases the button at the specified time(s).<br>Time is a list of either number of seconds remaining (such as <code>!1 tap 300</code>) or formatted time (such as <code>!1 tap 2:15</code).</dd>
+>     <dd>Presses and immediately releases the button at the specified time(s).<br>Time is a list of either number of seconds remaining (such as <code>!1 tap 300</code>) or formatted time (such as <code>!1 tap 2:15</code>).</dd>
 >     <dt><code>hold</code></dt>
 >     <dd>Holds the button down.</dd>
 >     <dt><code>release [time]</code></dt>
