@@ -56,6 +56,25 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Pushes the button when the specified colors light up. Colors must be specified as single-letter abbreviations (<code>r</code>, <code>y</code>, <code>g</code>, <code>b</code>, <code>m</code>, <code>w</code>).</dd>
 > </dl>
 
+## Only Connect
+> **In Round 1 (Egyptian Hieroglyphs):**
+> <dl>
+>     <dt><code>[hieroglyph]</dt>
+>     <dd>Pushes the button with the specified Egyptian hieroglyph on it.<br>Acceptable hieroglyph are: <code>Two Reeds</code>, <code>Lion</code>, <code>Twisted Flax </code>, <code>Horned Viper</code>, <code>Water</code>, <code>Eye of Horus </code>.</dd>
+>     <dt><code>[button]</dt>
+>     <dd>Pushes the button in the specified location.<br>Acceptable locations are: <code>tl</code>, <code>lt</code>, <code>tm</code>, <code>tc</code>, <code>mt</code>, <code>ct</code>, <code>tr</code>, <code>rt</code>, <code>bl</code>, <code>lb</code>, <code>bm</code>, <code>bc</code>, <code>mb</code>, <code>cb</code>, <code>br</code>, <code>rb</code> (where <code>t</code> = top, <code>b</code> = bottom, <code>l</code> = left, <code>r</code> = right, <code>m</code>/<code>c</code> = middle/center/centre); the same but fully written out (e.g. <code>topleft</code>, <code>bottomcentre</code>, etc.); or a number, where <code>1</code> = top left and <code>6</code> = bottom right.</dd>
+> </dl>
+> **In Round 2 (Connecting Wall):**
+> <dl>
+>     <dt><code>[buttons]</dt>
+>     <dd>Pushes the specified buttons. Buttons can be identified as:<ul>
+>         <li><code>tl</code>, <code>lt</code>, <code>tm</code>, <code>tc</code>, <code>mt</code>, <code>ct</code>, <code>tr</code>, <code>rt</code>, <code>ml</code>, <code>cl</code>, <code>lm</code>, <code>lc</code>, <code>mm</code>, <code>cm</code>, <code>mc</code>, <code>cc</code>, <code>mr</code>, <code>cr</code>, <code>rm</code>, <code>rc</code>, <code>bl</code>, <code>lb</code>, <code>bm</code>, <code>bc</code>, <code>mb</code>, <code>cb</code>, <code>br</code>, <code>rb</code> (where <code>t</code> = top, <code>b</code> = bottom, <code>l</code> = left, <code>r</code> = right, <code>m</code>/<code>c</code> = middle/center/centre);
+>         <li>the same but fully written out (e.g. <code>topleft</code>, <code>middlecenter</code>, <code>bottomcentre</code>, etc.);
+>         <li>a number, where <code>1</code> = top left and <code>9</code> = bottom right;
+>         <li>the actual character on the button (e.g. <code>ū</code>, <code>ą</code>, <code>ĝ</code>, etc.).
+>     </ul></dd>
+> </dl>
+
 ## Round Keypad
 > <dl>
 >     <dt><code>press [list]</code></dt>
