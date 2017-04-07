@@ -14,10 +14,16 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Fills a set of columns with water. The columns are specified as letters (A–E).</dd>
 > </dl>
 
+## Follow the Leader
+> <dl>
+>     <dt><code>cut [wires]</code></dt>
+>     <dd>Cuts the wires clockwise from each number specified. For example, <code>cut 1</code> cuts the wire clockwise from plug 1.</dd>
+> </dl>
+
 ## Forget Me Not
 > <dl>
 >     <dt><code>press [list]</code></dt>
->     <dd>Enters the provided sequence of digits.</dd>
+>     <dd>Enters the specified sequence of digits.</dd>
 > </dl>
 
 ## Friendship
