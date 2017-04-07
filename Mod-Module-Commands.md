@@ -49,7 +49,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 ## Round Keypad
 > <dl>
 >     <dt><code>press [list]</code></dt>
->     <dd>Press a sequence of buttons in <strong>list</strong>, referenced by their button index<br />Buttons are numbered 1 through 8, with the top-most being 1 and each successive number going clockwise (top-right is 2, right is 3, etc.).</dd>
+>     <dd>Presses a sequence of buttons in <strong>list</strong>, referenced by their button index<br />Buttons are numbered 1 through 8, with the top-most being 1 and each successive number going clockwise (top-right is 2, right is 3, etc.).</dd>
 > </dl>
 
 ## Safety Safe
