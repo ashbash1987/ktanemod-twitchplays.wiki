@@ -1,6 +1,6 @@
 This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>!</code> plus a numeric ID identifying the module, for example: <code>!47 submit</code>.
 
-**Jump to:** [Adjacent Letters](#adjacent-letters) | [Battleship](#battleship) | [Colored Squares](#colored-squares) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [Hexamaze](#hexamaze) | [Light Cycle](#light-cycle) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits)
+**Jump to:** [Adjacent Letters](#adjacent-letters) | [Battleship](#battleship) | [Broken Buttons](#broken-buttons) | [Colored Squares](#colored-squares) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [Light Cycle](#light-cycle) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits)
 
 ## Adjacent Letters
 > <dl>
@@ -22,6 +22,14 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Fills a set of rows with water. The rows are specified as numbers (1–5).</dd>
 >     <dt><code>col [letters]</code></dt>
 >     <dd>Fills a set of columns with water. The columns are specified as letters (A–E).</dd>
+> </dl>
+
+## Broken Buttons
+> <dl>
+>     <dt><code>press [button text]</code> or <code>press [col] [row]</code></dt>
+>     <dd>Presses either a button based on it's text, or it's position. Top left is 1, 1.</dd>
+>     <dt><code>submit [button position]</code></dt>
+>     <dd>Presses either the <code>left</code> or <code>right</code> submit button.</dd>
 > </dl>
 
 ## Colored Squares
@@ -52,6 +60,12 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Cycles through the seven available Elements of Harmony by pressing the Down button 7 times slowly.</dd>
 >     <dt><code>[element]</code></dt>
 >     <dd>Attempts to find the specified Element of Harmony and submits it if it is present. Acceptable Elements of Harmony are as listed in the module’s manual.</dd>
+> </dl>
+
+## The Gamepad
+> <dl>
+>     <dt><code>press [buttons]</code></dt>
+>     <dd>Presses the specified buttons. Acceptable button names: <ul><li>Spelled out: <code>left</code> <code>right</code> <code>up</code> <code>down</code> <code>backspace</code> <code>enter</code><li>Abbreviated: <code>l</code> <code>r</code> <code>u</code> <code>d</code> <code>e</code></ul></dd>
 > </dl>
 
 ## Hexamaze
