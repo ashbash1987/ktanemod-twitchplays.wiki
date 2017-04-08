@@ -27,7 +27,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 ## Broken Buttons
 > <dl>
 >     <dt><code>press "[button text]"</code> or <code>press [col] [row]</code></dt>
->     <dd>Presses either a button based on it's text, or it's position. Top left is 1, 1.</dd>
+>     <dd>Presses a button based either on its text or its position. Top left is <code>1 1</code>.</dd>
 >     <dt><code>submit [button position]</code></dt>
 >     <dd>Presses either the <code>left</code> or <code>right</code> submit button.</dd>
 > </dl>
@@ -65,7 +65,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 ## The Gamepad
 > <dl>
 >     <dt><code>press [buttons]</code></dt>
->     <dd>Presses the specified buttons. Acceptable button names: <ul><li>Spelled out: <code>left</code> <code>right</code> <code>up</code> <code>down</code> <code>backspace</code> <code>enter</code><li>Abbreviated: <code>l</code> <code>r</code> <code>u</code> <code>d</code> <code>e</code></ul></dd>
+>     <dd>Presses the specified buttons. Acceptable button names: <ul><li>Spelled out: <code>left</code> <code>right</code> <code>up</code> <code>down</code> <code>a</code> <code>b</code> <code>backspace</code> <code>enter</code><li>Abbreviated: <code>l</code> <code>r</code> <code>u</code> <code>d</code> <code>e</code></ul></dd>
 > </dl>
 
 ## Hexamaze
