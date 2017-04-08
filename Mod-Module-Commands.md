@@ -4,8 +4,6 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## Adjacent Letters
 > <dl>
->     <dt><code>toggle [letters]</code></dt>
->     <dd>Toggles the buttons with the specified letters on them.</dd>
 >     <dt><code>set [letters]</code></dt>
 >     <dd>Sets the buttons with the specified letters and unsets all the others.</dd>
 >     <dt><code>submit</code></dt>
