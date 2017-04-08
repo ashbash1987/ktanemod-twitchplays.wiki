@@ -26,7 +26,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## Broken Buttons
 > <dl>
->     <dt><code>press [button text]</code> or <code>press [col] [row]</code></dt>
+>     <dt><code>press "[button text]"</code> or <code>press [col] [row]</code></dt>
 >     <dd>Presses either a button based on it's text, or it's position. Top left is 1, 1.</dd>
 >     <dt><code>submit [button position]</code></dt>
 >     <dd>Presses either the <code>left</code> or <code>right</code> submit button.</dd>
