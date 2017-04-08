@@ -58,8 +58,8 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 > <dl>
 >     <dt><code>cycle</code></dt>
 >     <dd>Cycles through the seven available Elements of Harmony by pressing the Down button 7 times slowly.</dd>
->     <dt><code>[element]</code></dt>
->     <dd>Attempts to find the specified Element of Harmony and submits it if it is present. Acceptable Elements of Harmony are as listed in the module’s manual.</dd>
+>     <dt><code>submit [elements]</code></dt>
+>     <dd>Attempts to find any of the specified Elements of Harmony and submits the first one present on the module. Acceptable Elements of Harmony are as listed in the module’s manual.</dd>
 > </dl>
 
 ## The Gamepad
