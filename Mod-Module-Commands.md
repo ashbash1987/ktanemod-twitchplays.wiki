@@ -1,6 +1,6 @@
 This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>!</code> plus a numeric ID identifying the module, for example: <code>!47 submit</code>.
 
-**Jump to:** [Adjacent Letters](#adjacent-letters) | [Battleship](#battleship) | [Broken Buttons](#broken-buttons) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [Light Cycle](#light-cycle) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits)
+**Jump to:** [Adjacent Letters](#adjacent-letters) | [Battleship](#battleship) | [Broken Buttons](#broken-buttons) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Logic](#logic) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits) | [Web Design](#web-design)
 
 ## Adjacent Letters
 > <dl>
@@ -86,10 +86,26 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Performs a sequence of moves, separated by spaces. Acceptable names for the directions are:<ul><li>cardinal: <code>nw</code>, <code>n</code>, <code>ne</code>, <code>se</code>, <code>s</code>, <code>sw</code><li>clockface: <code>10</code>, <code>12</code>, <code>2</code>, <code>4</code>, <code>6</code>, <code>8</code><li>English: <code>upleft</code>/<code>leftup</code>, <code>up</code>, <code>upright</code>/<code>rightup</code>, <code>downright</code>/<code>rightdown</code>, <code>down</code>, <code>downleft</code>/<code>leftdown</code></ul></dd>
 > </dl>
 
+## HTTP Response
+> <dl>
+>     <dt><code>resp [code]</code></dt>
+>     <dd>Enters the specified 3 digit response code.</dd>
+> </dl>
+
 ## Light Cycle
 > <dl>
 >     <dt><code>[colors]</code></dt>
 >     <dd>Pushes the button when the specified colors light up. Colors must be specified as single-letter abbreviations (<code>r</code>, <code>y</code>, <code>g</code>, <code>b</code>, <code>m</code>, <code>w</code>).</dd>
+> </dl>
+
+## Logic
+> <dl>
+>     <dt><code>toggle [direction]</code></dt>
+>     <dd>Toggles the state of either the <code>up</code> <code>upper</code> or <code>down</code> <code>lower</code> button.</dd>
+>     <dt><code>tog [direction]</code> or <code>tog[direction]</code></dt>
+>     <dd>Toggles the state of either the <code>up</code> or <code>down</code> button.</dd>
+>     <dt><code>submit</code></dt>
+>     <dd>Presses the submit button.</dd>
 > </dl>
 
 ## Only Connect
@@ -174,4 +190,14 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Queries the two-letter code.</dd>
 >     <dt><code>submit [code]</dt>
 >     <dd>Submits the two-letter code.</dd>
+> </dl>
+
+## Web Design
+> <dl>
+>     <dt><code>accept</code> or <code>acc</code></dt>
+>     <dd>Presses the accept button on the module.</dd>
+>     <dt><code>consider</code> or <code>con</code></dt>
+>     <dd>Presses the consider button on the module.</dd>
+>     <dt><code>reject</code> or <code>rej</code></dt>
+>     <dd>Presses the reject button on the module.</dd>
 > </dl>
