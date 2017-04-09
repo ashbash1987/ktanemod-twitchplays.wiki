@@ -64,8 +64,8 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## The Gamepad
 > <dl>
->     <dt><code>press [buttons]</code></dt>
->     <dd>Presses the specified buttons. Acceptable button names: <ul><li>Spelled out: <code>left</code> <code>right</code> <code>up</code> <code>down</code> <code>a</code> <code>b</code> <code>backspace</code> <code>enter</code><li>Abbreviated: <code>l</code> <code>r</code> <code>u</code> <code>d</code> <code>e</code></ul></dd>
+>     <dt><code>submit [sequence]</code></dt>
+>     <dd>Submits a space separated sequence. Acceptable sequence items: <ul><li>Spelled out: <code>left</code> <code>right</code> <code>up</code> <code>down</code> <code>alpha</code> <code>beta</code><li>Abbreviated: <code>l</code> <code>r</code> <code>u</code> <code>d</code> <code>a</code> <code>b</code></ul></dd>
 > </dl>
 
 ## Hexamaze
