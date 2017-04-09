@@ -1,6 +1,6 @@
 This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>!</code> plus a numeric ID identifying the module, for example: <code>!47 submit</code>.
 
-**Jump to:** [Adjacent Letters](#adjacent-letters) | [Battleship](#battleship) | [Broken Buttons](#broken-buttons) | [Colored Squares](#colored-squares) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [Light Cycle](#light-cycle) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits)
+**Jump to:** [Adjacent Letters](#adjacent-letters) | [Battleship](#battleship) | [Broken Buttons](#broken-buttons) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [Light Cycle](#light-cycle) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits)
 
 ## Adjacent Letters
 > <dl>
@@ -30,6 +30,18 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Presses a button based either on its text or its position. Top left is <code>1 1</code>.</dd>
 >     <dt><code>submit [button position]</code></dt>
 >     <dd>Presses either the <code>left</code> or <code>right</code> submit button.</dd>
+> </dl>
+
+## Cheap Checkout
+> <dl>
+>     <dt><code>submit [change]</code></dt>
+>     <dd>Submits the specified amount of change.</dd>
+>     <dt><code>submit</code></dt>
+>     <dd>Presses the submit button.</dd>
+>     <dt><code>clear</code></dt>
+>     <dd>Presses the clear button.</dd>
+>     <dt><code>items</code></dt>
+>     <dd>Cycles through all of the items that are present.</dd>
 > </dl>
 
 ## Colored Squares
