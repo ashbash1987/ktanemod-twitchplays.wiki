@@ -1,6 +1,6 @@
 This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>!</code> plus a numeric ID identifying the module, for example: <code>!47 submit</code>.
 
-**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [The Bulb](#the-bulb) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Coordinates](#coordinates) | [Double-Oh](#double-oh) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Logic](#logic) | [Mystic Square](#mystic-square) | [Neutralization](#neutralization) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Text Field](#text-field) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits) | [Web Design](#web-design)
+**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [The Bulb](#the-bulb) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Color Math](#color-math) | [Colored Squares](#colored-squares) | [Coordinates](#coordinates) | [Double-Oh](#double-oh) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Logic](#logic) | [Mystic Square](#mystic-square) | [Neutralization](#neutralization) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Text Field](#text-field) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits) | [Web Design](#web-design)
 
 ## Adjacent Letters
 > <dl>
@@ -89,6 +89,14 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Presses the clear button.</dd>
 >     <dt><code>items</code></dt>
 >     <dd>Cycles through all of the items that are present.</dd>
+> </dl>
+
+## Color Math
+> <dl>
+>     <dt><code>set [color],[color],[color],[color]</code></dt>
+>     <dd>Sets the colors of right side LEDs from top to bottom. <code>[color]</code> must be a one letter abbreviation b, g, p, y, w, m, r, o, a and k which stands for blue, green, purple, yellow, white, magenta, red, orange, gray and black, respectively.</dd>
+>     <dt><code>submit</code></dt>
+>     <dd>Presses the submit button.</dd>
 > </dl>
 
 ## Colored Squares
