@@ -165,12 +165,8 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## Logic
 > <dl>
->     <dt><code>toggle [direction]</code></dt>
->     <dd>Toggles the state of either the <code>up</code> <code>upper</code> or <code>down</code> <code>lower</code> button.</dd>
->     <dt><code>tog [direction]</code> or <code>tog[direction]</code></dt>
->     <dd>Toggles the state of either the <code>up</code> or <code>down</code> button.</dd>
->     <dt><code>submit</code></dt>
->     <dd>Presses the submit button.</dd>
+>     <dt><code>submit [bool] [bool]</code></dt>
+>     <dd>Sets the state of top and bottom buttons respectively and then automatically submits the answer. <code>[bool]</code> can be <code>false</code>, <code>f</code>, <code>true</code>, or <code>t</code>.</dd>
 > </dl>
 
 ## Mystic Square
