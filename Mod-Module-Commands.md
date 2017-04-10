@@ -13,11 +13,21 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 ## Adventure Game
 > <dl>
 >     <dt><code>cycle stats</code></dt>
->     <dd>Cycles the Stats</dd>
+>     <dd>Cycles the Stats.</dd>
 >     <dt><code>cycle items</code> or <code>cycle weapons</code> or <code>cycle inventory</code></dt>
->     <dd>Cycles through the Inventory</dd>
+>     <dd>Cycles through the Inventory.</dd>
 >     <dt><code>use [item]</code></dt>
 >     <dd>Uses the specified item.</dd>
+> </dl>
+
+## Astrology
+> <dl>
+>     <dt><code>press [button] [digit]</code></dt>
+>     <dd>Presses specified [button] when the timer has matching [digit].  Valid button names are: <ul>
+>        <li>For Good Omen - <code>good</code>, <code>good on</code>, <code>goodomen</code>, <code>good omen</code>, <code>goodomenon</code>, <code>good omen on</code>
+>        <li>For Poor Omen - <code>bad</code>, <code>bad on</code>, <code>badomen</code>, <code>bad omen</code>, <code>badomenon</code>, <code>bad omen on</code>, <code>poor</code>, <code>poor on</code>, <code>pooromen</code>,<code>poor omen</code>, <code>pooromenon</code>, <code>poor omen on</code>
+>        <li>For No Omen - <code>no</code>, <code>no on</code>, <code>noomen</code>, <code>no omen</code>, <code>noomenon</code>, <code>no omen on</code>
+>       </ul></dd>
 > </dl>
 
 ## Battleship
