@@ -181,10 +181,6 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >         <li>the same but fully written out (e.g. <code>topleft</code>, <code>middlecenter</code>, <code>bottomcentre</code>, etc.);
 >         <li>a number from 1–8, meaning to push the button with that number.
 >     </ul></dd>
->     <dt><code>tog [direction]</code> or <code>tog[direction]</code></dt>
->     <dd>Toggles the state of either the <code>up</code> or <code>down</code> button.</dd>
->     <dt><code>submit</code></dt>
->     <dd>Presses the submit button.</dd>
 > </dl>
 
 ## Neutralization
