@@ -1,6 +1,6 @@
 This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>!</code> plus a numeric ID identifying the module, for example: <code>!47 submit</code>.
 
-**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [The Bulb](#the-bulb) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Coordinates](#coordinates) | [Double-Oh](#double-oh) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Logic](#logic) | [Neutralization](#neutralization) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Text Field](#text-field) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits) | [Web Design](#web-design)
+**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [The Bulb](#the-bulb) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Coordinates](#coordinates) | [Double-Oh](#double-oh) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Logic](#logic) | [Mystic Square](#mystic-square) | [Neutralization](#neutralization) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Text Field](#text-field) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits) | [Web Design](#web-design)
 
 ## Adjacent Letters
 > <dl>
@@ -46,7 +46,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## Blind Alley
 > <dl>
->     <dt><code>press [buttons]</dt>
+>     <dt><code>press [buttons]</code></dt>
 >     <dd>Presses the specified buttons, separated by spaces. Buttons can be identified as:<ul>
 >         <li><code>tl</code>, <code>lt</code>, <code>tm</code>, <code>tc</code>, <code>mt</code>, <code>ct</code>, <code>tr</code>, <code>rt</code>, <code>ml</code>, <code>cl</code>, <code>lm</code>, <code>lc</code>, <code>mm</code>, <code>cm</code>, <code>mc</code>, <code>cc</code>, <code>mr</code>, <code>cr</code>, <code>rm</code>, <code>rc</code>, <code>bl</code>, <code>lb</code>, <code>bm</code>, <code>bc</code>, <code>mb</code>, <code>cb</code>, <code>br</code>, <code>rb</code> (where <code>t</code> = top, <code>b</code> = bottom, <code>l</code> = left, <code>r</code> = right, <code>m</code>/<code>c</code> = middle/center/centre); or
 >         <li>the same but fully written out (e.g. <code>topleft</code>, <code>middlecenter</code>, <code>bottomcentre</code>, etc.).
@@ -173,6 +173,20 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Presses the submit button.</dd>
 > </dl>
 
+## Mystic Square
+> <dl>
+>     <dt><code>press [buttons]</code></dt>
+>     <dd>Pushes the specified buttons, separated by spaces. Buttons can be identified as:<ul>
+>         <li><code>tl</code>, <code>lt</code>, <code>tm</code>, <code>tc</code>, <code>mt</code>, <code>ct</code>, <code>tr</code>, <code>rt</code>, <code>ml</code>, <code>cl</code>, <code>lm</code>, <code>lc</code>, <code>mm</code>, <code>cm</code>, <code>mc</code>, <code>cc</code>, <code>mr</code>, <code>cr</code>, <code>rm</code>, <code>rc</code>, <code>bl</code>, <code>lb</code>, <code>bm</code>, <code>bc</code>, <code>mb</code>, <code>cb</code>, <code>br</code>, <code>rb</code> (where <code>t</code> = top, <code>b</code> = bottom, <code>l</code> = left, <code>r</code> = right, <code>m</code>/<code>c</code> = middle/center/centre);
+>         <li>the same but fully written out (e.g. <code>topleft</code>, <code>middlecenter</code>, <code>bottomcentre</code>, etc.);
+>         <li>a number from 1–8, meaning to push the button with that number.
+>     </ul></dd>
+>     <dt><code>tog [direction]</code> or <code>tog[direction]</code></dt>
+>     <dd>Toggles the state of either the <code>up</code> or <code>down</code> button.</dd>
+>     <dt><code>submit</code></dt>
+>     <dd>Presses the submit button.</dd>
+> </dl>
+
 ## Neutralization
 > <dl>
 >     <dt><code>base [direction]</code></dt>
@@ -190,9 +204,9 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 ## Only Connect
 > **In Round 1 (Egyptian Hieroglyphs):**
 > <dl>
->     <dt><code>press [hieroglyph]</dt>
+>     <dt><code>press [hieroglyph]</code></dt>
 >     <dd>Pushes the button with the specified Egyptian hieroglyph on it.<br>Acceptable hieroglyph are: <code>Two Reeds</code>, <code>Lion</code>, <code>Twisted Flax</code>, <code>Horned Viper</code>, <code>Water</code>, <code>Eye of Horus</code>.</dd>
->     <dt><code>press [button]</dt>
+>     <dt><code>press [button]</code></dt>
 >     <dd>Pushes the button in the specified location. Acceptable locations are:<ul>
 >         <li><code>tl</code>, <code>lt</code>, <code>tm</code>, <code>tc</code>, <code>mt</code>, <code>ct</code>, <code>tr</code>, <code>rt</code>, <code>bl</code>, <code>lb</code>, <code>bm</code>, <code>bc</code>, <code>mb</code>, <code>cb</code>, <code>br</code>, <code>rb</code> (where <code>t</code> = top, <code>b</code> = bottom, <code>l</code> = left, <code>r</code> = right, <code>m</code>/<code>c</code> = middle/center/centre);
 >         <li>the same but fully written out (e.g. <code>topleft</code>, <code>bottomcentre</code>, etc.); or
@@ -201,7 +215,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >
 > **In Round 2 (Connecting Wall):**
 > <dl>
->     <dt><code>press [buttons]</dt>
+>     <dt><code>press [buttons]</code></dt>
 >     <dd>Pushes the specified buttons, separated by spaces. Buttons can be identified as:<ul>
 >         <li><code>tl</code>, <code>lt</code>, <code>tm</code>, <code>tc</code>, <code>mt</code>, <code>ct</code>, <code>tr</code>, <code>rt</code>, <code>ml</code>, <code>cl</code>, <code>lm</code>, <code>lc</code>, <code>mm</code>, <code>cm</code>, <code>mc</code>, <code>cc</code>, <code>mr</code>, <code>cr</code>, <code>rm</code>, <code>rc</code>, <code>bl</code>, <code>lb</code>, <code>bm</code>, <code>bc</code>, <code>mb</code>, <code>cb</code>, <code>br</code>, <code>rb</code> (where <code>t</code> = top, <code>b</code> = bottom, <code>l</code> = left, <code>r</code> = right, <code>m</code>/<code>c</code> = middle/center/centre);
 >         <li>the same but fully written out (e.g. <code>topleft</code>, <code>middlecenter</code>, <code>bottomcentre</code>, etc.);
@@ -220,7 +234,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 > <dl>
 >     <dt><code>[dial] [amount]</code></dt>
 >     <dd>Turns the given dial the given number of times.<br><code>[dial]</code> can be one of the following: <code>TL</code> <code>TM</code> <code>TR</code> <code>BL</code> <code>BM</code> <code>BR</code>.</dd>
->     <dt><code>[dial1] [dial2] [dial3] [dial4] [dial5] [dial6]</dt>
+>     <dt><code>[dial1] [dial2] [dial3] [dial4] [dial5] [dial6]</code></dt>
 >     <dd>Turns every dial the given number of times.</dd>
 >     <dt><code>submit</code></dt>
 >     <dd>Pulls the lever.</dd>
@@ -260,7 +274,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## Tic-Tac-Toe
 > <dl>
->     <dt><code>[buttons]</dt>
+>     <dt><code>[buttons]</code></dt>
 >     <dd>Pushes the specified buttons, separated by spaces. Buttons can be identified as:<ul>
 >         <li><code>tl</code>, <code>lt</code>, <code>tm</code>, <code>tc</code>, <code>mt</code>, <code>ct</code>, <code>tr</code>, <code>rt</code>, <code>ml</code>, <code>cl</code>, <code>lm</code>, <code>lc</code>, <code>mm</code>, <code>cm</code>, <code>mc</code>, <code>cc</code>, <code>mr</code>, <code>cr</code>, <code>rm</code>, <code>rc</code>, <code>bl</code>, <code>lb</code>, <code>bm</code>, <code>bc</code>, <code>mb</code>, <code>cb</code>, <code>br</code>, <code>rb</code> (where <code>t</code> = top, <code>b</code> = bottom, <code>l</code> = left, <code>r</code> = right, <code>m</code>/<code>c</code> = middle/center/centre);
 >         <li>the same but fully written out (e.g. <code>topleft</code>, <code>middlecenter</code>, <code>bottomcentre</code>, etc.);
@@ -271,9 +285,9 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## Two Bits
 > <dl>
->     <dt><code>query [code]</dt>
+>     <dt><code>query [code]</code></dt>
 >     <dd>Queries the two-letter code.</dd>
->     <dt><code>submit [code]</dt>
+>     <dt><code>submit [code]</code></dt>
 >     <dd>Submits the two-letter code.</dd>
 > </dl>
 
