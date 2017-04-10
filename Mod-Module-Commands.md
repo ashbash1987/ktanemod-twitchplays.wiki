@@ -1,6 +1,6 @@
 This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>!</code> plus a numeric ID identifying the module, for example: <code>!47 submit</code>.
 
-**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Logic](#logic) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits) | [Web Design](#web-design)
+**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Logic](#logic) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits) | [Web Design](#web-design)
 
 ## Adjacent Letters
 > <dl>
@@ -59,6 +59,12 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Presses a button based either on its text or its position. Top left is <code>1 1</code>.</dd>
 >     <dt><code>submit [button position]</code></dt>
 >     <dd>Presses either the <code>left</code> or <code>right</code> submit button.</dd>
+> </dl>
+
+## Caesar Cipher
+> <dl>
+>     <dt><code>press [letters]</code></dt>
+>     <dd>Inputs the specified sequence of letters. (Note that the module will always issue a strike or solve after 5 letters, no sooner, no later.)</dd>
 > </dl>
 
 ## Cheap Checkout
