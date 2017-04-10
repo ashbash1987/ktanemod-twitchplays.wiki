@@ -12,16 +12,25 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## Battleship
 > <dl>
->     <dt><code>radar [coordinates]</code><br><code>scan [coordinates]</code></dt>
+>     <dt><code>radar [coordinates]</code> or <code>scan [coordinates]</code></dt>
 >     <dd>Uses the Radar tool on a set of coordinates (A1–E5), separated by spaces.</dd>
->     <dt><code>miss [coordinates]</code><br><code>water [coordinates]</code></dt>
+>     <dt><code>miss [coordinates]</code> or <code>water [coordinates]</code></dt>
 >     <dd>Uses the Water tool on a set of coordinates (A1–E5), separated by spaces.</dd>
->     <dt><code>hit [coordinates]</code><br><code>torpedo [coordinates]</code></dt>
+>     <dt><code>hit [coordinates]</code> or <code>torpedo [coordinates]</code></dt>
 >     <dd>Uses the Torpedo tool on a set of coordinates (A1–E5), separated by spaces.</dd>
 >     <dt><code>row [numbers]</code></dt>
 >     <dd>Fills a set of rows with water. The rows are specified as numbers (1–5).</dd>
 >     <dt><code>col [letters]</code></dt>
 >     <dd>Fills a set of columns with water. The columns are specified as letters (A–E).</dd>
+> </dl>
+
+## Blind Alley
+> <dl>
+>     <dt><code>press [buttons]</dt>
+>     <dd>Presses the specified buttons, separated by spaces. Buttons can be identified as:<ul>
+>         <li><code>tl</code>, <code>lt</code>, <code>tm</code>, <code>tc</code>, <code>mt</code>, <code>ct</code>, <code>tr</code>, <code>rt</code>, <code>ml</code>, <code>cl</code>, <code>lm</code>, <code>lc</code>, <code>mm</code>, <code>cm</code>, <code>mc</code>, <code>cc</code>, <code>mr</code>, <code>cr</code>, <code>rm</code>, <code>rc</code>, <code>bl</code>, <code>lb</code>, <code>bm</code>, <code>bc</code>, <code>mb</code>, <code>cb</code>, <code>br</code>, <code>rb</code> (where <code>t</code> = top, <code>b</code> = bottom, <code>l</code> = left, <code>r</code> = right, <code>m</code>/<code>c</code> = middle/center/centre); or
+>         <li>the same but fully written out (e.g. <code>topleft</code>, <code>middlecenter</code>, <code>bottomcentre</code>, etc.).
+>     </ul></dd>
 > </dl>
 
 ## Broken Buttons
