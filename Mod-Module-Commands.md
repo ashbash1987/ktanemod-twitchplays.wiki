@@ -1,6 +1,6 @@
 This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>!</code> plus a numeric ID identifying the module, for example: <code>!47 submit</code>.
 
-**Jump to:** [Adjacent Letters](#adjacent-letters) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Logic](#logic) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits) | [Web Design](#web-design)
+**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Logic](#logic) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits) | [Web Design](#web-design)
 
 ## Adjacent Letters
 > <dl>
@@ -8,6 +8,16 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Sets the buttons with the specified letters and unsets all the others.</dd>
 >     <dt><code>submit</code></dt>
 >     <dd>Pushes the submit button.</dd>
+> </dl>
+
+## Adventure Game
+> <dl>
+>     <dt><code>cycle stats</code></dt>
+>     <dd>Cycles the Stats</dd>
+>     <dt><code>cycle items</code> or <code>cycle weapons</code> or <code>cycle inventory</code></dt>
+>     <dd>Cycles through the Inventory</dd>
+>     <dt><code>use [item]</code></dt>
+>     <dd>Uses the specified item.</dd>
 > </dl>
 
 ## Battleship
