@@ -1,6 +1,6 @@
 This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>!</code> plus a numeric ID identifying the module, for example: <code>!47 submit</code>.
 
-**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Logic](#logic) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits) | [Web Design](#web-design)
+**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Coordinates](#coordinates) | [Double-Oh](#double-oh) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Logic](#logic) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits) | [Web Design](#web-design)
 
 ## Adjacent Letters
 > <dl>
@@ -89,6 +89,24 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Presses every non-white button in the first row that has any non-white buttons.</dd>
 > </dl>
 
+## Coordinates
+> <dl>
+>     <dt><code>cycle</code></dt>
+>     <dd>Slowly cycles through all the clues on the module.</dd>
+>     <dt><code>submit [answer]</code></dt>
+>     <dd>Submits the first clue that begins with <code>answer</code>. For example, to submit “1 left 1 down from 12 o’clock”, it may be sufficient to write <code>submit 1 left</code>.</dd>
+>     <dt><code>submit chinese [number]</code></dt>
+>     <dd>Submits the clue that consists of the Chinese numerals for the specified number. For example, <code>submit chinese 47</code> will submit 四十七 if present.</dd>
+> </dl>
+
+## Double-Oh
+> <dl>
+>     <dt><code>cycle</code></dt>
+>     <dd>Slowly presses each button three times, thus cycling through the buttons without changing the current location in the grid.</dd>
+>     <dt><code>press [buttons]</code></dt>
+>     <dd>Presses the specified sequence of buttons. Valid button names are: <code>horiz1</code> (↔), <code>horiz2</code> (⇔), <code>vert1</code> (↕), <code>vert2</code> (⇕) and <code>submit</code> (▣).</dd>
+> </dl>
+
 ## Follow the Leader
 > <dl>
 >     <dt><code>cut [wires]</code></dt>
@@ -154,7 +172,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >         <li>the same but fully written out (e.g. <code>topleft</code>, <code>bottomcentre</code>, etc.); or
 >         <li>a number, where <code>1</code> = top left and <code>6</code> = bottom right.</ul></dd>
 > </dl>
-> 
+>
 > **In Round 2 (Connecting Wall):**
 > <dl>
 >     <dt><code>press [buttons]</dt>
