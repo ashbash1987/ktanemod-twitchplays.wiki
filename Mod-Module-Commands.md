@@ -1,6 +1,6 @@
 This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>!</code> plus a numeric ID identifying the module, for example: <code>!47 submit</code>.
 
-**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Coordinates](#coordinates) | [Double-Oh](#double-oh) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Logic](#logic) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits) | [Web Design](#web-design)
+**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [The Bulb](#the-bulb) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Colored Squares](#colored-squares) | [Coordinates](#coordinates) | [Double-Oh](#double-oh) | [Follow the Leader](#follow-the-leader) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Logic](#logic) | [Neutralization](#neutralization) | [Only Connect](#only-connect) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Text Field](#text-field) | [Tic-Tac-Toe](#tic-tac-toe) | [Two Bits](#two-bits) | [Web Design](#web-design)
 
 ## Adjacent Letters
 > <dl>
@@ -59,6 +59,18 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Presses a button based either on its text or its position. Top left is <code>1 1</code>.</dd>
 >     <dt><code>submit [button position]</code></dt>
 >     <dd>Presses either the <code>left</code> or <code>right</code> submit button.</dd>
+> </dl>
+
+## The Bulb
+> <dl>
+>     <dt><code>o</code> or <code>0</code> or <code>press o</code> or <code>press 0</code></dt>
+>     <dd>Presses the O button.</dd>
+>     <dt><code>i</code> or <code>1</code> or <code>press i</code> or <code>press 1</code></dt>
+>     <dd>Presses the I button.</dd>
+>     <dt><code>screw</code> or <code>screw in</code> or <code>screwin</code> or <code>s</code></dt>
+>     <dd>Screws the bulb in.</dd>
+>     <dt><code>unscrew</code> or <code>u</code></dt>
+>     <dd>Unscrews the bulb.</dd>
 > </dl>
 
 ## Caesar Cipher
@@ -161,6 +173,20 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Presses the submit button.</dd>
 > </dl>
 
+## Neutralization
+> <dl>
+>     <dt><code>base [direction]</code></dt>
+>     <dd>Changes the selected base, use <code>prev</code> for previous and <code>next</code> for next.</dd>
+>     <dt><code>conc set [num]</code></dt>
+>     <dd>Sets the drop counts to desire value directly. <code>[num]</code> can be 00 to 99 inclusive. (2 digits required.)</dd>
+>     <dt><code>conc var [num]</code></dt>
+>     <dd>Adds or subtracts to the current drop counts. <code>[num]</code> can be -99 to 99 inclusive. (2 digits required.)</dd>
+>     <dt><code>filter</code> or <code>toggle</code></dt>
+>     <dd>Toggles the state of filter.</dd>
+>     <dt><code>titrate</code> or <code>submit</code></dt>
+>     <dd>Presses the titrate button.</dd>
+> </dl>
+
 ## Only Connect
 > **In Round 1 (Egyptian Hieroglyphs):**
 > <dl>
@@ -224,6 +250,12 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Holds the button down.</dd>
 >     <dt><code>release [time]</code></dt>
 >     <dd>Releases the button at the specified time(s).</dd>
+> </dl>
+
+## Text Field
+> <dl>
+>     <dt><code>press [col],[row]</code></dt>
+>     <dd>Presses the button based on a coordinate. <code>[col]</code> is 1 to 4 inclusive and <code>[row]</code> is 1 to 3 inclusive.</dd>
 > </dl>
 
 ## Tic-Tac-Toe
