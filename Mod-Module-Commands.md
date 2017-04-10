@@ -261,7 +261,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 ## Text Field
 > <dl>
 >     <dt><code>press [col],[row]</code></dt>
->     <dd>Presses the button based on a coordinate. <code>[col]</code> is 1 to 4 inclusive and <code>[row]</code> is 1 to 3 inclusive.</dd>
+>     <dd>Presses the button based on a coordinate. Multiple coordinates can be entered separated by space. Invalid or repeated coordinates will be skipped automatically. <code>[col]</code> is 1 to 4 inclusive and <code>[row]</code> is 1 to 3 inclusive.</dd>
 > </dl>
 
 ## Tic-Tac-Toe
