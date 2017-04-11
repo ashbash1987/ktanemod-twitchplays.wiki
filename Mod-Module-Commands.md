@@ -119,6 +119,12 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Submits the clue that consists of the Chinese numerals for the specified number. For example, <code>submit chinese 47</code> will submit 四十七 if present.</dd>
 > </dl>
 
+## Crazy Talk
+> <dl>
+>     <dt><code>toggle [down time] [up time]</code></dt>
+>     <dd>Toggles the Switch on the matching seconds digit of [down time] and [up time]</dd>
+> </dl>
+
 ## Double-Oh
 > <dl>
 >     <dt><code>cycle</code></dt>
