@@ -245,8 +245,8 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dt><code>press [buttons]</dt>
 >     <dd>Pushes the specified buttons, separated by spaces. Buttons can be identified as:<ul>
 >         <li><code>l</code>, <code>r</code>, <code>ccw</code>, <code>cw</code>, <code>set</code>
->         <li>the same, but fully written out (e.g. <code>left</code>, <code>right</code>, <code>counterclockwise</code>, <code>clockwise</code>
->         <li><code>submit</code> can be used in place of <code>set</code>
+>         <li>the same, but fully written out (e.g. <code>left</code>, <code>right</code>, <code>counterclockwise</code> etc...)
+>         <li><code>submit</code> is the same as <code>set</code>
 >     </ul></dd>
 > </dl>
 
