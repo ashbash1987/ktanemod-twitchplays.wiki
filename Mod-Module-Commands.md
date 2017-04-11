@@ -139,6 +139,16 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Cuts the wires clockwise from each number specified. For example, <code>cut 1</code> cuts the wire clockwise from plug 1.</dd>
 > </dl>
 
+## Foreign Exchange Rates
+> <dl>
+>     <dt><code>press [button]</code></dt>
+>     <dd>Pushes the specified button. Button can be identified as:<ul>
+>         <li><code>tl</code>, <code>lt</code>, <code>tm</code>, <code>tc</code>, <code>mt</code>, <code>ct</code>, <code>tr</code>, <code>rt</code>, <code>ml</code>, <code>cl</code>, <code>lm</code>, <code>lc</code>, <code>mm</code>, <code>cm</code>, <code>mc</code>, <code>cc</code>, <code>mr</code>, <code>cr</code>, <code>rm</code>, <code>rc</code>, <code>bl</code>, <code>lb</code>, <code>bm</code>, <code>bc</code>, <code>mb</code>, <code>cb</code>, <code>br</code>, <code>rb</code> (where <code>t</code> = top, <code>b</code> = bottom, <code>l</code> = left, <code>r</code> = right, <code>m</code>/<code>c</code> = middle/center/centre);
+>         <li>the same but fully written out (e.g. <code>topleft</code>, <code>middlecenter</code>, <code>bottomcentre</code>, etc.);
+>         <li>a number from 1–9, With 1 as top left.
+>     </ul></dd>
+> </dl>
+
 ## Forget Me Not
 > <dl>
 >     <dt><code>press [list]</code></dt>
