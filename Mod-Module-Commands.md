@@ -192,7 +192,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dt><code>press play</code></dt>
 >     <dd>Plays the sound effect the listening module has</dd>
 >     <dt><code>press [buttons]</code></dt>
->     <dd>Presses the specified buttons. buttons may be separated by spaces or entered as one word. The buttons are <code>$</code>, <code>#</code> <code>*</code> <code>&</code>
+>     <dd>Presses the specified buttons. buttons may be separated by spaces or entered as one word. The buttons are <code>$</code>, <code>#</code>, <code>*</code>, <code>&</code>
 > </dl>
 
 ## Logic
