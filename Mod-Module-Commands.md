@@ -309,6 +309,21 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     </ul></dd>
 > </dl>
 
+## Turn the Key
+> <dl>
+>     <dt><code>turn [m:ss]</code></dt>
+>     <dd>Turns the Key at the specified time.</dd>
+> </dl>
+
+## Turn the Keys
+> <dl>
+>     <dt><code>turn [direction]</dt>
+>     <dd>Turns the key specified by direction.  Direction can be the following: <ul>
+>         <li><code>l</code>, <code>r</code>
+>         <li>The fully spelled out english name: <code>left</code>, <code>right</code>
+>     </ul></dd>
+> </dl>
+
 ## Two Bits
 > <dl>
 >     <dt><code>query [code]</code></dt>
