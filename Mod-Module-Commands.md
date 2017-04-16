@@ -298,8 +298,12 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## Safety Safe
 > <dl>
+>     <dt><code>cycle</code></dt>
+>     <dd>Turns All 6 dials exactly 12 times each at a reasonable pace for finding the click points.</dd>
 >     <dt><code>[dial] [amount]</code></dt>
->     <dd>Turns the given dial the given number of times.<br><code>[dial]</code> can be one of the following: <code>TL</code> <code>TM</code> <code>TR</code> <code>BL</code> <code>BM</code> <code>BR</code>.</dd>
+>     <dd>Turns the given dial the given number of times.<br><code>[dial]</code> can be one of the following:<ul>
+>         <li><code>TL</code> <code>TM</code> <code>TC</code> <code>TR</code> <code>BL</code> <code>BM</code> <code>BC</code> <code>BR</code>. The Letters can also be swapped, so <code>LT</code> <code>MT</code> etc...
+>         <li>You can also use the Full english names. so <code>TopLeft</code> <code>TopMiddle</code> etc... Swapping works here too.</ul></dd>
 >     <dt><code>[dial1] [dial2] [dial3] [dial4] [dial5] [dial6]</code></dt>
 >     <dd>Turns every dial the given number of times.</dd>
 >     <dt><code>submit</code></dt>
