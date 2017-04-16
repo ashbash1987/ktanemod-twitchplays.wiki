@@ -227,6 +227,16 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Sets the state of top and bottom buttons respectively and then automatically submits the answer. <code>[bool]</code> can be <code>false</code>, <code>f</code>, <code>true</code>, or <code>t</code>.</dd>
 > </dl>
 
+## Modules Against Humanity
+> <dl>
+>     <dt><code>press reset</code></dt>
+>     <dd>Resets the Black and White cards both to card 1</dd>
+>     <dt><code>press submit</code></dt>
+>     <dd>Submits the displayed cards</dd>
+>     <dt><code>move [color] [offset]</code>
+>     <dd>Moves the specified <code>[color]</code> card to the specified <code>[offset]</code>.  <code>[color]</code> can be <code>white</code> or <code>black</code>. <code>[offset]</code> is a number either positive or negative.</dd>
+> </dl>
+
 ## Mystic Square
 > <dl>
 >     <dt><code>press [buttons]</code></dt>
