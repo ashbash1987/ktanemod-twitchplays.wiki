@@ -380,10 +380,8 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## Two Bits
 > <dl>
->     <dt><code>query [code]</code></dt>
->     <dd>Queries the two-letter code.</dd>
->     <dt><code>submit [code]</code></dt>
->     <dd>Submits the two-letter code.</dd>
+>     <dt><code>press [buttons]</code></dt>
+>     <dd>Presses the specified <code>[buttons]</code>. The Buttons are <code>B</code> <code>C</code> <code>D</code> <code>E</code> <code>G</code> <code>K</code> <code>P</code> <code>T</code> <code>V</code> <code>Z</code> <code>Query</code> <code>Submit</code>.  The <code>Query</code> and <code>Submit</code> needs to be separated from the rest of the buttons with spaces. The letter buttons however can have spaces omitted.</dd>
 > </dl>
 
 ## Web Design
