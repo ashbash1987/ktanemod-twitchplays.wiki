@@ -1,6 +1,6 @@
 This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>!</code> plus a numeric ID identifying the module, for example: <code>!47 submit</code>.
 
-**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [The Bulb](#the-bulb) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Color Flash](#color-flash) | [Color Math](#color-math) | [Colored Squares](#colored-squares) | [Coordinates](#coordinates) | [Crazy Talk](#crazy-talk) | [Cryptography](#cryptography) | [Double-Oh](#double-oh) | [Follow the Leader](#follow-the-leader) | [Foreign Exchange Rates](#foreign-exchange-rates) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Lights Out](#lights-out) | [Listening](#listening) | [Logic](#logic) | [Mystic Square](#mystic-square) | [Neutralization](#neutralization) | [Only Connect](#only-connect) | [Orientation Cube](#orientation-cube) | [Piano Keys](#piano-keys) | [Probing](#probing) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Semaphore](#semaphore) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Text Field](#text-field) | [Tic-Tac-Toe](#tic-tac-toe) | [Turn the Key](#turn-the-key) | [Turn the Keys](#turn-the-keys) | [Two Bits](#two-bits) | [Web Design](#web-design)
+**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [The Bulb](#the-bulb) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Chess](#chess) | [Color Flash](#color-flash) | [Color Math](#color-math) | [Colored Squares](#colored-squares) | [Coordinates](#coordinates) | [Crazy Talk](#crazy-talk) | [Cryptography](#cryptography) | [Double-Oh](#double-oh) | [Follow the Leader](#follow-the-leader) | [Foreign Exchange Rates](#foreign-exchange-rates) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Lights Out](#lights-out) | [Listening](#listening) | [Logic](#logic) | [Modules Against Humanity](#modules-against-humanity) | [Mystic Square](#mystic-square) | [Neutralization](#neutralization) | [Only Connect](#only-connect) | [Orientation Cube](#orientation-cube) | [Piano Keys](#piano-keys) | [Probing](#probing) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Semaphore](#semaphore) | [Silly Slots](#silly-slots) | [Simon States](#simon-states) | [Square Button](#square-button) | [Text Field](#text-field) | [Tic-Tac-Toe](#tic-tac-toe) | [Turn the Key](#turn-the-key) | [Turn the Keys](#turn-the-keys) | [Two Bits](#two-bits) | [Web Design](#web-design)
 
 ## Adjacent Letters
 > <dl>
@@ -89,6 +89,14 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Presses the clear button.</dd>
 >     <dt><code>items</code></dt>
 >     <dd>Cycles through all of the items that are present.</dd>
+> </dl>
+
+## Chess
+> <dl>
+>      <dt><code>cycle</code></dt>
+>      <dd>Cycles through positions 1-6</dd>
+>      <dt><code>press [buttons]</code></dt>
+>      <dd>Presses the specified <code>[buttons]</code>.  The buttons can be from A-F and 1-6</dd>
 > </dl>
 
 ## Color Flash
