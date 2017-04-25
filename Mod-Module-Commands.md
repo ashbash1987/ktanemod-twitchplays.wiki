@@ -1,6 +1,6 @@
 This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>!</code> plus a numeric ID identifying the module, for example: <code>!47 submit</code>.
 
-**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [The Bulb](#the-bulb) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Chess](#chess) | [Color Flash](#color-flash) | [Color Math](#color-math) | [Colored Squares](#colored-squares) | [Coordinates](#coordinates) | [Crazy Talk](#crazy-talk) | [Cryptography](#cryptography) | [Double-Oh](#double-oh) | [Follow the Leader](#follow-the-leader) | [Foreign Exchange Rates](#foreign-exchange-rates) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Lights Out](#lights-out) | [Listening](#listening) | [Logic](#logic) | [Laundry](#laundry) | [Modules Against Humanity](#modules-against-humanity) | [Mystic Square](#mystic-square) | [Neutralization](#neutralization) | [Only Connect](#only-connect) | [Orientation Cube](#orientation-cube) | [Piano Keys](#piano-keys) | [Probing](#probing) | [Rock-Paper-Scissors-Lizard-Spock](#rock-paper-scissors-lizard-spock) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Semaphore](#semaphore) | [Silly Slots](#silly-slots) | [Simon Screams](#simon-screams) | [Simon States](#simon-states) | [Souvenir](#souvenir) | [Square Button](#square-button) | [Text Field](#text-field) | [Tic-Tac-Toe](#tic-tac-toe) | [Turn the Key](#turn-the-key) | [Turn the Keys](#turn-the-keys) | [Two Bits](#two-bits) | [Web Design](#web-design)
+**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [The Bulb](#the-bulb) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Chess](#chess) | [Color Flash](#color-flash) | [Color Math](#color-math) | [Colored Squares](#colored-squares) | [Coordinates](#coordinates) | [Crazy Talk](#crazy-talk) | [Cryptography](#cryptography) | [Double-Oh](#double-oh) | [Follow the Leader](#follow-the-leader) | [Foreign Exchange Rates](#foreign-exchange-rates) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Lights Out](#lights-out) | [Listening](#listening) | [Logic](#logic) | [Laundry](#laundry) | [Modules Against Humanity](#modules-against-humanity) | [Mystic Square](#mystic-square) | [Neutralization](#neutralization) | [Only Connect](#only-connect) | [Orientation Cube](#orientation-cube) | [Piano Keys](#piano-keys) | [Probing](#probing) | [Rock-Paper-Scissors-Lizard-Spock](#rock-paper-scissors-lizard-spock) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Semaphore](#semaphore) | [Silly Slots](#silly-slots) | [Simon Screams](#simon-screams) | [Simon States](#simon-states) | [Souvenir](#souvenir) | [Square Button](#square-button) | [Text Field](#text-field) | [Tic-Tac-Toe](#tic-tac-toe) | [Turn the Key](#turn-the-key) | [Turn the Keys](#turn-the-keys) | [Two Bits](#two-bits) | [Web Design](#web-design) | [Wire Placement](#wire-placement) | [Word Search](#word-search)
 
 ## Adjacent Letters
 > <dl>
@@ -439,3 +439,16 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dt><code>reject</code> or <code>rej</code></dt>
 >     <dd>Presses the reject button on the module.</dd>
 > </dl>
+
+## Wire Placement
+> <dl>
+>     <dt><code>cut [coordinates]</code></dt>
+>     <dd>Cuts the wires connected to the specified coordinates.<br>Coordinates must be specified as <code>A1</code> to <code>D4</code>.</dd>
+> </dl>
+
+## Word Search
+> <dl>
+>     <dt><code>select [coordinate1] [coordinate2]</code> or <code>select [coordinate1] to [coordinate2]</code> or <code>select from [coordinate1] to [coordinate2]</code></dt>
+>     <dd>Selects the word starting from <strong>coordinate1</strong> and ending at <strong>coordinate2</strong>.<br>Coordinates can be specified as either <code>A1</code> to <code>F6</code> or as <code>1,1</code> to <code>6,6</code> (no space after the comma allowed).</dd>
+> </dl>
+
