@@ -63,14 +63,16 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## The Bulb
 > <dl>
->     <dt><code>o</code> or <code>0</code> or <code>press o</code> or <code>press 0</code></dt>
+>     <dt><code>press o</code> or <code>press 0</code></dt>
 >     <dd>Presses the O button.</dd>
->     <dt><code>i</code> or <code>1</code> or <code>press i</code> or <code>press 1</code></dt>
+>     <dt><code>press i</code> or <code>press 1</code></dt>
 >     <dd>Presses the I button.</dd>
->     <dt><code>screw</code> or <code>screw in</code> or <code>screwin</code> or <code>s</code></dt>
+>     <dt><code>screw</code> or <code>screw in</code> or <code>screw it in</code></dt>
 >     <dd>Screws the bulb in.</dd>
->     <dt><code>unscrew</code> or <code>u</code></dt>
+>     <dt><code>unscrew</code></dt>
 >     <dd>Unscrews the bulb.</dd>
+>     <dt><code>[command], [command], ...</code></dt>
+>     <dd>Performs a sequence of the above commands. For example: <code>press O, unscrew, press I, O, screw</code>.</dd>
 > </dl>
 
 ## Caesar Cipher
