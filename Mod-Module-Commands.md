@@ -1,6 +1,6 @@
 This page lists the Twitch commands currently supported by modded KTANE modules. In the game, every command must be prepended by <code>!</code> plus a numeric ID identifying the module, for example: <code>!47 submit</code>.
 
-**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [The Bulb](#the-bulb) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Chess](#chess) | [Color Flash](#color-flash) | [Color Math](#color-math) | [Colored Squares](#colored-squares) | [Coordinates](#coordinates) | [Crazy Talk](#crazy-talk) | [Cryptography](#cryptography) | [Double-Oh](#double-oh) | [Follow the Leader](#follow-the-leader) | [Foreign Exchange Rates](#foreign-exchange-rates) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Lights Out](#lights-out) | [Listening](#listening) | [Logic](#logic) | [Laundry](#laundry) | [Modules Against Humanity](#modules-against-humanity) | [Mystic Square](#mystic-square) | [Neutralization](#neutralization) | [Only Connect](#only-connect) | [Orientation Cube](#orientation-cube) | [Piano Keys](#piano-keys) | [Probing](#probing) | [Rock-Paper-Scissors-Lizard-Spock](#rock-paper-scissors-lizard-spock) | [Round Keypad](#round-keypad) | [Safety Safe](#safety-safe) | [Semaphore](#semaphore) | [Silly Slots](#silly-slots) | [Simon Screams](#simon-screams) | [Simon States](#simon-states) | [Souvenir](#souvenir) | [Square Button](#square-button) | [Text Field](#text-field) | [Tic-Tac-Toe](#tic-tac-toe) | [Turn the Key](#turn-the-key) | [Turn the Keys](#turn-the-keys) | [Two Bits](#two-bits) | [Web Design](#web-design) | [Wire Placement](#wire-placement) | [Word Search](#word-search)
+**Jump to:** [Adjacent Letters](#adjacent-letters) | [Adventure Game](#adventure-game) | [Astrology](#astrology) | [Battleship](#battleship) | [Blind Alley](#blind-alley) | [Broken Buttons](#broken-buttons) | [The Bulb](#the-bulb) | [Caesar Cipher](#caesar-cipher) | [Cheap Checkout](#cheap-checkout) | [Chess](#chess) | [Color Flash](#color-flash) | [Color Math](#color-math) | [Colored Squares](#colored-squares) | [Coordinates](#coordinates) | [Crazy Talk](#crazy-talk) | [Cryptography](#cryptography) | [Double-Oh](#double-oh) | [Follow the Leader](#follow-the-leader) | [Foreign Exchange Rates](#foreign-exchange-rates) | [Forget Me Not](#forget-me-not) | [Friendship](#friendship) | [The Gamepad](#the-gamepad) | [Hexamaze](#hexamaze) | [HTTP Response](#http-response) | [Light Cycle](#light-cycle) | [Lights Out](#lights-out) | [Listening](#listening) | [Logic](#logic) | [Laundry](#laundry) | [Modules Against Humanity](#modules-against-humanity) | [Mystic Square](#mystic-square) | [Neutralization](#neutralization) | [Only Connect](#only-connect) | [Orientation Cube](#orientation-cube) | [Piano Keys](#piano-keys) | [Probing](#probing) | [Rock-Paper-Scissors-Lizard-Spock](#rock-paper-scissors-lizard-spock) | [Round Keypad](#round-keypad) | [Rubik’s Cube](#rubiks-cube) | [Safety Safe](#safety-safe) | [Semaphore](#semaphore) | [Silly Slots](#silly-slots) | [Simon Screams](#simon-screams) | [Simon States](#simon-states) | [Souvenir](#souvenir) | [Square Button](#square-button) | [Text Field](#text-field) | [Tic-Tac-Toe](#tic-tac-toe) | [Turn the Key](#turn-the-key) | [Turn the Keys](#turn-the-keys) | [Two Bits](#two-bits) | [Web Design](#web-design) | [Wire Placement](#wire-placement) | [Word Search](#word-search)
 
 ## Adjacent Letters
 > <dl>
@@ -332,10 +332,20 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 >     <dd>Presses a sequence of buttons in <strong>list</strong>, referenced by their button index<br />Buttons are numbered 1 through 8, with the top-most being 1 and each successive number going clockwise (top-right is 2, right is 3, etc.).</dd>
 > </dl>
 
+## Rubik’s Cube
+> <dl>
+>     <dt><code>rotate</code></dt>
+>     <dd>Rotates the cube around so you can see all the necessary colors.</dd>
+>     <dt><code>reset</code></dt>
+>     <dd>Resets the cube to the original state.</dd>
+>     <dt><code>[moves]</code></dt>
+>     <dd>Performs the specified sequence of moves, separated by spaces. Supported moves are: <code>U</code>, <code>L</code>, <code>F</code>, <code>R</code>, <code>D</code>, <code>B</code> (clockwise rotations); <code>U'</code>, <code>L'</code> etc. (counter-clockwise); and <code>U2</code>, <code>L2</code>, etc. (half-turns).
+> </dl>
+
 ## Safety Safe
 > <dl>
 >     <dt><code>cycle</code></dt>
->     <dd>Turns All 6 dials exactly 12 times each at a reasonable pace for finding the click points.</dd>
+>     <dd>Turns all 6 dials exactly 12 times each at a reasonable pace for finding the click points.</dd>
 >     <dt><code>[dial] [amount]</code></dt>
 >     <dd>Turns the given dial the given number of times.<br><code>[dial]</code> can be one of the following:<ul>
 >         <li><code>TL</code> <code>TM</code> <code>TC</code> <code>TR</code> <code>BL</code> <code>BM</code> <code>BC</code> <code>BR</code>. The Letters can also be swapped, so <code>LT</code> <code>MT</code> etc...
