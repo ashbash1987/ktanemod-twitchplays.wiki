@@ -24,11 +24,11 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 > <dl>
 >     <dt><code>press [button]</code></dt>
 >     <dd>Presses the specified button. Valid button names are: <ul>
->        <li>For Good Omen: <code>good</code>, <code>good on</code>, <code>goodomen</code>, <code>good omen</code>, <code>goodomenon</code>, <code>good omen on</code>
->        <li>For Poor Omen: <code>bad</code>, <code>bad on</code>, <code>badomen</code>, <code>bad omen</code>, <code>badomenon</code>, <code>bad omen on</code>, <code>poor</code>, <code>poor on</code>, <code>pooromen</code>,<code>poor omen</code>, <code>pooromenon</code>, <code>poor omen on</code>
->        <li>For No Omen: <code>no</code>, <code>no on</code>, <code>noomen</code>, <code>no omen</code>, <code>noomenon</code>, <code>no omen on</code>
+>        <li>For Good Omen: <code>good</code>, <code>good omen</code>
+>        <li>For Poor Omen: <code>bad</code>, <code>bad omen</code>, <code>poor</code>, <code>poor omen</code>
+>        <li>For No Omen: <code>no</code>, <code>no omen</code>
 >       </ul></dd>
->     <dt><code>press [button] [digit]</code></dt>
+>     <dt><code>press [button] on [digit]</code></dt>
 >     <dd>Presses the specified button when the timer contains the specified digit. Valid button names are the same as above.</dd>
 > </dl>
 
