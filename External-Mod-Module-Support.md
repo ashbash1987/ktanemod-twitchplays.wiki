@@ -30,7 +30,7 @@ This implementation option will allow you to do the following:
 * Wait for seconds using `yield return new WaitForSeconds(__);`
 * Wait for the next frame using `yield return null;`
 * A `KMSelectable` object to interact with; *Twitch Plays* will hold down the interaction of this object until the **same** `KMSelectable` object is yielded again, either by this command or a subsequent command
-* A 'KMSelectable' array. This causes ALL of the buttons to be pressed unless one of the ones pressed causes a strike, in which case, the remainder of the sequence is aborted.
+* A `KMSelectable []` array. This causes ALL of the buttons to be pressed unless one of the ones pressed causes a strike, in which case, the remainder of the sequence is aborted.
 * A string to denote special cases like the following:
     * `"strike"` indicates that this command will cause a strike at some later point; all this does is tell *Twitch Plays* to attribute the strike to the author of this command
     * `"solve"` indicates that this command will solve the module at some later point; all this does is tell *Twitch Plays* to attribute the solve to the author of this command
