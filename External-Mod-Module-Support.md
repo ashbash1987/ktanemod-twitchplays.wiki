@@ -30,10 +30,13 @@ This implementation option will allow you to do the following:
 * Wait for seconds using `yield return new WaitForSeconds(__);`
 * Wait for the next frame using `yield return null;`
 * A `KMSelectable` object to interact with; *Twitch Plays* will hold down the interaction of this object until the **same** `KMSelectable` object is yielded again, either by this command or a subsequent command
+* A 'KMSelectable' array. This causes ALL of the buttons to be pressed unless one of the ones pressed causes a strike, in which case, the remainder of the sequence is aborted.
 * A string to denote special cases like the following:
     * `"strike"` indicates that this command will cause a strike at some later point; all this does is tell *Twitch Plays* to attribute the strike to the author of this command
     * `"solve"` indicates that this command will solve the module at some later point; all this does is tell *Twitch Plays* to attribute the solve to the author of this command
-    * `"trycancel"` indicates that this command is allowed to be cancelled at the given time of the yield
+    * `"trycancel"` indicates that this command is allowed to be cancelled at the given time of the yield.  Just know that you won't be able to clean up if you do your cancel this way, and there is a pending !cancel or !stop.
+    * `"cancelled"` indicates that you have stopped processing the command in response to the `TwitchShouldCancelCommand` bool being set to true.
+    * '"sendtochat {message}"' Send a message directly to twitch chat.
 * A `Quaternion` object to change the orientation of the bomb; this is only useful for very specific scenarios that require re-orientation of the bomb to inspect the module (e.g. Perspective Pegs)
 
 You could also interact directly with your own `KMSelectable` objects without passing them through to *Twitch Plays*.
@@ -42,11 +45,27 @@ Be aware that the coroutine should `yield return` something if the command given
 
 Also, be aware that *Twitch Plays* plays the commands out in a single-queue and doesn't dispatch the actions simultaneously. To this fact, ensure that your command response doesn't halt the coroutine excessively, unless the module's design explicitly infers this style of behaviour (like releasing a button on a specific condition).
 
+## Other options
+All of these options can be either public or private, but they likewise must be non-static.
+
+    bool TwitchShouldCancelCommand;
+
+This is a way for the Advanced command to be notified that it should cancel the processing.  If you define this and see in the code that it is set to true, then stop processing the command, clean up, then do a `yield return "cancelled"` to acknowledge the cancel.
+
+    string TwitchManualCode;
+
+This allows you to specify the manual that is looked up on ktane.timwi.de when `!{id} manual` is entered. 
+
+    string TwitchHelpMessage;
+
+This allows you to specify the help message displaying examples of how to input the command.
+
 ## Examples
 
 ### Easy/Simple Option
 *Semaphore* test code:
 
+    public string TwitchHelpMessage = "Move to the next flag with !{0} move right or !{0} press right. Move to previous flag with !{0} move left or !{0} press left.  Submit with !{0} press ok.";
     public KMSelectable[] ProcessTwitchCommand(string command)
     {
         if (command.Equals("press left", StringComparison.InvariantCultureIgnoreCase) ||
@@ -70,6 +89,8 @@ Also, be aware that *Twitch Plays* plays the commands out in a single-queue and 
 ### Advanced Option
 *Colour Flash* test code:
 
+    public string TwitchManualCode = "Color Flash";
+    public string TwitchHelpMessage = "Submit the correct response with !{0} press yes 3, or !{0} press no 5.";
     public IEnumerator ProcessTwitchCommand(string command)
     {
         Match modulesMatch = Regex.Match(command, "^press (yes|no|y|n) ([1-8]|any)$", RegexOptions.IgnoreCase);
