@@ -36,7 +36,7 @@ This implementation option will allow you to do the following:
     * `"solve"` indicates that this command will solve the module at some later point; all this does is tell *Twitch Plays* to attribute the solve to the author of this command
     * `"trycancel"` indicates that this command is allowed to be cancelled at the given time of the yield.  Just know that you won't be able to clean up if you do your cancel this way, and there is a pending !cancel or !stop.
     * `"cancelled"` indicates that you have stopped processing the command in response to the `TwitchShouldCancelCommand` bool being set to true.
-    * '"sendtochat {message}"' Send a message directly to twitch chat.
+    * `"sendtochat {message}"` Send a message directly to twitch chat.
 * A `Quaternion` object to change the orientation of the bomb; this is only useful for very specific scenarios that require re-orientation of the bomb to inspect the module (e.g. Perspective Pegs)
 
 You could also interact directly with your own `KMSelectable` objects without passing them through to *Twitch Plays*.
