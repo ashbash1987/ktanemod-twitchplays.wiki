@@ -54,11 +54,11 @@ This is a way for the Advanced command to be notified that it should cancel the 
 
     string TwitchManualCode;
 
-This allows you to specify the manual that is looked up on ktane.timwi.de when `!{id} manual` is entered. 
+This allows you to specify the manual that is looked up on ktane.timwi.de when `!{id} manual` is entered into chat.
 
     string TwitchHelpMessage;
 
-This allows you to specify the help message displaying examples of how to input the command.
+This allows you to specify the help message displaying examples of how to input the command, when `!{id} help` is entered into chat.
 
 ## Examples
 
