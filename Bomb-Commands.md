@@ -8,7 +8,7 @@
     <td>Pick up the bomb</td>
   </tr>
   <tr>
-    <td><code>!bomb turn</code><br /><code>!bomb turn round</code><br /><code>!bomb turn around</code></td>
+    <td><code>!bomb turn</code><br /><code>!bomb flip</code><br /><code>!bomb turn round</code><br /><code>!bomb turn around</code></td>
     <td>Turn the bomb around</td>
   </tr>
   <tr>
