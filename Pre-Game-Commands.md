@@ -6,7 +6,7 @@
   </tr>
   <tr>
     <td><code>!binder hold</code><br /><code>!binder pick up</code></td>
-    <td>Pick up the binder<br /><em>The binder must be picked up before you can interact with it with any of the commands below</em></td>
+    <td>Pick up the binder</em></td>
   </tr>
   <tr>
     <td><code>!binder drop</code><br /><code>!binder let go</code><br /><code>!binder put down</code></td>
@@ -20,6 +20,9 @@
     <td><code>!binder select</code></td>
     <td>Clicks the active selection</td>
   </tr>
+  <tr>
+    <td><code>!binder select &lt;x&gt;</code></td>
+    <td>Click the <strong>x</strong><sup>th</sup> item on the current page, starting from the top.</td>
 </table>
 
 ## Freeplay Case Commands
@@ -30,7 +33,7 @@
   </tr>
   <tr>
     <td><code>!freeplay hold</code><br /><code>!freeplay pick up</code></td>
-    <td>Pick up the freeplay case<br /><em>The freeplay case must be picked up before you can interact with it with any of the commands below</em></td>
+    <td>Pick up the freeplay case</td>
   </tr>
   <tr>
     <td><code>!freeplay drop</code><br /><code>!freeplay let go</code><br /><code>!freeplay put down</code></td>
@@ -72,4 +75,7 @@
     <td><code>!freeplay start</code></td>
     <td>Starts the freeplay bomb</td>
   </tr>
+  <tr>
+    <td><code>!freeplay start &lt;timer&gt; &lt;modules&gt; &lt;needy&gt; &lt;hardcore&gt;</code></td>
+    <td>If any of the options are provided, sets them and then starts the freeplay bomb.<br /><em><b>timer</b> is in the form <code>m:ss</code>; <b>modules</b> is an integer; <b>needy</b> and <b>hardcore</b> are the strings <code>needy</code> and <code>hardcore</core></em>
 </table>
