@@ -24,7 +24,7 @@
     <td>Show one edge of the bomb only.<br /><em><b>edge</b> is one of <code>top</code>/<code>bottom</code>/<code>left</code>/<code>right</code></td>
   </tr>
   <tr>
-    <td><code>!bomb time</code><br /><code>!bomb clock</code></td>
+    <td><code>!bomb time</code><br /><code>!bomb timer</code><br /><code>!bomb clock</code></td>
     <td>Show how much time is left on the bomb's clock</td>
   </tr>
   <tr>
