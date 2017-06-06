@@ -28,7 +28,7 @@
     <td>Show how much time is left on the bomb's clock</td>
   </tr>
   <tr>
-    <td><code>!bomb timestamp<br /><code>!bomb date</code></td>
+    <td><code>!bomb timestamp</code><br /><code>!bomb date</code></td>
     <td>Show the time/date that the bomb was started<br /><em>This is useful for some modded modules that use the start date</td>
   </tr>
   <tr>
