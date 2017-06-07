@@ -37,6 +37,8 @@ This implementation option will allow you to do the following:
     * `"trycancel"` indicates that this command is allowed to be cancelled at the given time of the yield.  Just know that you won't be able to clean up if you do your cancel this way, and there is a pending !cancel or !stop.
     * `"cancelled"` indicates that you have stopped processing the command in response to the `TwitchShouldCancelCommand` bool being set to true.
     * `"sendtochat {message}"` Send a message directly to twitch chat.
+    * `"multiple strikes"` Indicates that the issued command is going to cause more than one strike, so should disable the internal strike tracker in order to avoid flooding the chat with `"VoteNay Module {id} got a strike! +1 strike to {Nickname}"` for as many strikes as will be awarded.
+    * `"award strikes {count}"` Used after `"multiple strikes"` to actually award the strikes to the author of the command.  Be sure this is done AFTER the command that is going to cause multiple strikes is processed, before returning control to twitch plays.
 * A `Quaternion` object to change the orientation of the bomb; this is only useful for very specific scenarios that require re-orientation of the bomb to inspect the module (e.g. Perspective Pegs)
 
 You could also interact directly with your own `KMSelectable` objects without passing them through to *Twitch Plays*.
