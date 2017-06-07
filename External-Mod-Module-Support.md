@@ -140,3 +140,53 @@ This allows you to specify the help message displaying examples of how to input 
             yield return buttonSelectable;
         }
     }
+
+*Monsplde, Fight!* Test code:
+
+    IEnumerator ProcessTwitchCommand(string command)
+    {
+        int btn = -1;
+        command = command.ToLowerInvariant().Trim();
+
+        //position based
+        if (Regex.IsMatch(command, @"^press [a-zA-Z]+$"))
+        {
+            command = command.Substring(6).Trim();
+            switch (command)
+            {
+                case "tl": case "lt": case "topleft": case "lefttop": btn = 0; break;
+                case "tr": case "rt": case "topright": case "righttop": btn = 1; break;
+                case "bl": case "lb": case "buttomleft": case "leftbuttom": btn = 2; break;
+                case "br": case "rb": case "bottomright": case "rightbottom": btn = 3; break;
+                default: yield break;
+            }
+        }
+        else
+        { 
+            //direct name with "use"
+            if (Regex.IsMatch(command, @"^use [a-z ]+$"))
+            {
+                command = command.Substring(4).Trim();
+            }
+
+            //direct name without "use"
+            if (command == MD.names[moveIDs[0]].Replace('\n', ' ').ToLowerInvariant()) btn = 0;
+            else if (command == MD.names[moveIDs[1]].Replace('\n', ' ').ToLowerInvariant()) btn = 1;
+            else if (command == MD.names[moveIDs[2]].Replace('\n', ' ').ToLowerInvariant()) btn = 2;
+            else if (command == MD.names[moveIDs[3]].Replace('\n', ' ').ToLowerInvariant()) btn = 3;
+            else yield break;
+        }
+        if (btn == -1) yield break;
+
+        yield return null;
+        if (MD.specials[moveIDs[btn]] == "BOOM" && CD.specials[crID] != "DOC")
+        {
+            yield return "multiple strikes";
+            OnPress(btn);
+            yield return "award strikes 5";
+        }
+        else
+        {
+            OnPress(btn);
+        }
+    }
