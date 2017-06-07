@@ -11,12 +11,24 @@ Each module will have an associated ID, noted by a message-box flyout adjacent t
     <td>Focus on a specific module on the bomb
   </tr>
   <tr>
+    <td><code>!&lt;id&gt; bomb &lt;turn&gt;</code><br /><code>!&lt;id&gt; queue &lt;turn&gt;</code></td>
+    <td>Trigger a bomb turn as soon as this module is solved<br /><em><b>turn</b> is any valid bomb turn command, e.g. <code>turn</code>/<code>flip</code>/<code>turn around</code>...</td>
+  </tr>
+  <tr>
     <td><code>!cancel</code></td>
     <td>Cancels the current active command if the command is taking a long time to process
   </tr>
   <tr>
     <td><code>!stop</code></td>
     <td>Stops all queued commands from being processed and also cancels the current active command
+  </tr>
+  <tr>
+    <td><code>!&lt;id&gt; help</code></td>
+    <td>Show an short list of <em>Twitch Plays</em>-specific commands and instructions for this module</td>
+  </tr>
+  <tr>
+    <td><code>!&lt;id&gt; manual</code></td>
+    <td>Show a link to the instruction manual for this module alone</td>
   </tr>
 </table>
 
@@ -69,17 +81,17 @@ i.e. top-left is 1, top-right is 2, bottom-left is 3, bottom-right is 4.</em></t
   <!-- Memory -->
   <tr>
     <td rowspan="2"><strong>Memory</strong></td>
-    <td><code>!&lt;id&gt; position &lt;x&gt;</code></td>
+    <td><code>!&lt;id&gt; position &lt;x&gt;</code><br /><code>!&lt;id&gt; pos &lt;x&gt;</code><br /><code>!&lt;id&gt; p &lt;x&gt;</code></td>
     <td>Press a button in the <strong>x</strong> position</td>
   </tr>
   <tr>
-    <td><code>!&lt;id&gt; label &lt;x&gt;</code></td>
+    <td><code>!&lt;id&gt; label &lt;x&gt;</code><br /><code>!&lt;id&gt; lab &lt;x&gt;</code><br /><code>!&lt;id&gt; l &lt;x&gt;</code></td>
     <td>Press a button labelled as <strong>x</strong></td>
   </tr>
   <!-- Morse Code -->
   <tr>
     <td><strong>Morse Code</strong></td>
-    <td><code>!&lt;id&gt; transmit &lt;x&gt;</code></td>
+    <td><code>!&lt;id&gt; transmit &lt;x&gt;</code><br /><code>!&lt;id&gt; trans &lt;x&gt;</code><br /><code>!&lt;id&gt; xmit &lt;x&gt;</code><br /><code>!&lt;id&gt; tx &lt;x&gt;</code></td>
     <td>Transmit at frequency 5.<strong>x</strong> Mhz</td>
   </tr>
   <!-- Complicated Wires -->
@@ -90,17 +102,21 @@ i.e. top-left is 1, top-right is 2, bottom-left is 3, bottom-right is 4.</em></t
   </tr>
   <!-- Wire Sequences -->
   <tr>
-    <td rowspan="3"><strong>Wire Sequences</strong></td>
+    <td rowspan="4"><strong>Wire Sequences</strong></td>
     <td><code>!&lt;id&gt; cut &lt;list&gt;</code></td>
     <td>Cut wires in <strong>list</strong>, reference by their wire index<br /><em>Wires index is determined by the number slot that they are plugged in to.</em></td>
   </tr>
   <tr>
-    <td><code>!&lt;id&gt; down</code></td>
+    <td><code>!&lt;id&gt; down</code><br /><code>!&lt;id&gt; d</code></td>
     <td>Move down a panel</td>
   </tr>
   <tr>
-    <td><code>!&lt;id&gt; up</code></td>
+    <td><code>!&lt;id&gt; up</code><br /><code>!&lt;id&gt; u</code></td>
     <td>Move up a panel</td>
+  </tr>
+  <tr>
+    <td><code>!&lt;id&gt; cut &lt;list&gt; &lt;move&gt;</code></td>
+    <td>Cut one or more wires, then move up/down a panel.<br /><em><b>move</b> is one of <code>up</code>/<code>u</code>/<code>down</code>/<code>d</code></td>
   </tr>
   <!-- Mazes -->
   <tr>
@@ -112,11 +128,11 @@ i.e. top-left is 1, top-right is 2, bottom-left is 3, bottom-right is 4.</em></t
   <tr>
     <td rowspan="2"><strong>Passwords</strong></td>
     <td><code>!&lt;id&gt; cycle &lt;x&gt;</code></td>
-    <td>Cycle through the character column at index <strong>x</strong><br /><em>Character column index is determined in order from left to right, first column being 1.</em></td>
+    <td>Cycle through the character column at index <strong>x</strong><br /><em>Character column index is determined in order from left to right, first column being 1. If <strong>x</strong> is not provided, cycles through column 1</em></td>
   </tr>
   <tr>
     <td><code>!&lt;id&gt; &lt;x&gt;</code></td>
-    <td>Try and submit a password <strong>x</strong><br /><em>Submit will not be pressed unless the word can be spelled as specified.</em></td>
+    <td>Try and submit a password <strong>x</strong><br /><em>Submit will not be pressed unless the word can be spelled as specified. The word <code>claim</code> is ignored.</em></td>
   </tr>
 </table>
 
@@ -146,7 +162,7 @@ i.e. top-left is 1, top-right is 2, bottom-left is 3, bottom-right is 4.</em></t
   <!-- Knobs -->
   <tr>
     <td><strong>Knobs</strong></td>
-    <td><code>!&lt;id&gt; rotate &lt;x&gt;</code></td>
+    <td><code>!&lt;id&gt; rotate &lt;x&gt;</code><br /><code>!&lt;id&gt; turn &lt;x&gt;</code></td>
     <td>Rotate the knob <strong>x</strong> number of clicks</td>
   </tr>
 </table>
