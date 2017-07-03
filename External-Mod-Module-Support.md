@@ -142,7 +142,32 @@ This allows you to specify the help message displaying examples of how to input 
     }
 
 *Monsplde, Fight!* Test code:
+    //In the header portion of your project, include this item, then hook it up in the prefab.
+    public KMBombInfo Info;
 
+    //The following line was present in the void start() routine.
+        Info.OnBombExploded += BombExploded;
+
+    bool exploded;  //Used to detect when the bomb has exploded.
+    int strikesToExplosion;  //Used to count how many strikes it took for "BOOM" to explode the bomb.
+    void BombExploded()
+    {
+        exploded = true;
+    }
+
+    //The following lines were present in the void OnPress(int btnID) routine to deal with the multi-strike explosion
+        if (MD.specials[moveIDs[buttonID]] == "BOOM" && CD.specials[crID] != "DOC")
+        {
+            while (!exploded)
+            {
+                Module.HandleStrike();
+                strikesToExplosion++;
+            }
+            //BOOM!
+            Debug.LogFormat("[MonsplodeFight #{0}] Pressed BOOM!", _moduleId);
+        }
+
+    //Now the actual ProcessTwitchCommand routine. 
     IEnumerator ProcessTwitchCommand(string command)
     {
         int btn = -1;
@@ -179,11 +204,13 @@ This allows you to specify the help message displaying examples of how to input 
         if (btn == -1) yield break;
 
         yield return null;
+
+        //Special case to catch when the chat command orders "BOOM" to be pressed against anyone other than DocSplode.
         if (MD.specials[moveIDs[btn]] == "BOOM" && CD.specials[crID] != "DOC")
         {
             yield return "multiple strikes";
             OnPress(btn);
-            yield return "award strikes 5";
+            yield return string.Format("award strikes {0}",strikesToExplosion);
         }
         else
         {
