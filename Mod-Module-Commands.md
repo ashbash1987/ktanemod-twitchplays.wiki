@@ -461,7 +461,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 ## Skewed Slots
 > <dl>
 >     <dt>submit <code>a</code> <code>b</code> <code>c</code></dt>
->     <dd>Changes the slots to <code>a</code> <code>b</code> <code>c</code>, and then submits.</dd>
+>     <dd>Changes the slots to <code>a</code> <code>b</code> <code>c</code>, and then presses submit.</dd>
 > </dl>
 
 ## Simon Screams
