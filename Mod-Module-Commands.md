@@ -590,6 +590,8 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 > <dl>
 >     <dt><code>roll</code></dt>
 >     <dd>Rolls the dice, keeping the same dice that are already kept.</dd>
+>     <dt><code>roll until [number]</code></dt>
+>     <dd>Repeatedly rolls the dice until one of the rolled dice shows the specified number.</dd>
 >     <dt><code>keep [colors]</code></dt>
 >     <dd>Keeps the specified dice only (and unkeeps any dice not specified), then rolls the remaining dice. <code>[colors]</code> is a comma-separated list of: <code>white</code>, <code>purple</code>, <code>blue</code>, <code>yellow</code>, <code>black</code>.</dd>
 > </dl>
