@@ -339,10 +339,12 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 > <dl>
 >     <dt><code>base [direction]</code></dt>
 >     <dd>Changes the selected base, use <code>prev</code> for previous and <code>next</code> for next.</dd>
+>     <dt><code>base [name]</code></dt>
+>     <dd>Changes the selected base, valid names are <code>NH3</code>, <code>LiOH</code>, <code>NaOH</code>, and <code>KOH</code>.</dd>
 >     <dt><code>conc set [num]</code></dt>
->     <dd>Sets the drop counts to desire value directly. <code>[num]</code> can be 00 to 99 inclusive. (2 digits required.)</dd>
+>     <dd>Sets the drop counts to desire value directly. <code>[num]</code> can be 0 to 99 inclusive.</dd>
 >     <dt><code>conc var [num]</code></dt>
->     <dd>Adds or subtracts to the current drop counts. <code>[num]</code> can be -99 to 99 inclusive. (2 digits required.)</dd>
+>     <dd>Adds or subtracts to the current drop counts. <code>[num]</code> can be -99 to 99 inclusive.</dd>
 >     <dt><code>filter</code> or <code>toggle</code></dt>
 >     <dd>Toggles the state of filter.</dd>
 >     <dt><code>titrate</code> or <code>submit</code></dt>
