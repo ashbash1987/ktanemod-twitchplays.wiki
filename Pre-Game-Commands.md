@@ -65,7 +65,7 @@
   </tr>
   <tr>
     <td><code>!freeplay mods only on</code></td>
-    <td>Sets the mods only switch to the on position (if available)</td>
+    <td>Sets the mods only switch to the on position (if available)<br /><em>The mods only switch is used to disable vanilla modules - it does not enable mods (in fact, it does nothing at all if no mods are enabled), and Twitch Plays does not currently have a way to do so.</em></td>
   </tr>
   <tr>
     <td><code>!freeplay mods only off</code></td>
