@@ -28,6 +28,3 @@ The file should look a little like this:
 Change the fields with the appropriate information for your Twitch user and channel. To get your AuthToken, go to https://twitchapps.com/tmi/ to generate a valid OAuth token. **DO NOT** share this OAuth token with anyone else, as it is essentially a password to that Twitch account. Also note that the value you enter for `channelName` will need to be all lower-case.
 
 Once you have changed this configuration file and saved the changes, launch up *KTaNE* again, enable mods, and *TP:KTaNE* should then initialise and connect to the designated Twitch Chat channel.
-
-## *KTaNE* won't respond to input!
-Yeah, sorry about that. At the time of writing this, the input system for *KTaNE* is completely disabled when running *TP:KTaNE*, which obviously makes things difficult if you're trying to configure the game for capture. Eventually, this will be fixed in a future update!
