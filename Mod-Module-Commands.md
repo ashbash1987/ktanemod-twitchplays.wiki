@@ -80,7 +80,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## Needy Button Masher
 > <dl>
->     <dt><code>press "[number]"</code> or <code>mash "[number]"</code> or <code>push "[number]"</code></dt>
+>     <dt><code>press [number]</code> or <code>mash [number]</code> or <code>push [number]</code></dt>
 >     <dd>Presses the button on the module a given number of times.</dd>
 > </dl>
 
