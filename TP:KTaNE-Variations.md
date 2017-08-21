@@ -1,0 +1,5 @@
+_TP:KTaNE_ has been fairly regularly broadcast on Twitch from users such as gogobmn, elias5891bomb, lucas7yoshi, amongst many others. Since _TP:KTaNE_ is an open-source mod for KTaNE, some streamers may decide to add additional features into the mod to add further user engagement to their stream.
+
+The wiki here and any issues raised on this particular repository will only be concerned with the base/vanilla implementation that is present in the Steam Workshop version of the mod. No support will be given to additional changes that are available on specific streams. If you are unsure if some functionality is stream-specific, contact the streamer directly and they should be able to help you out.
+
+However, if you feel that some functionality that is present on a specific stream version should be made available in the base/vanilla version of the mod, then you can raise an issue for that. The streamer may or may not oblige with the queried issue though.
