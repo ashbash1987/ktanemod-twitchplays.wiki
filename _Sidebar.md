@@ -1,7 +1,7 @@
 ## Introduction
 * [[Home]]
 * [[Setup]]
-* [[TP:KTaNE Variations]
+* [[TP:KTaNE Variations]]
 
 ## Command Reference
 * [[Pre-Game Commands]]
