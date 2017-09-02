@@ -468,10 +468,14 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## Semaphore
 > <dl>
+>     <dt><code>cycle</code></dt>
+>     <dd>Cycles through all flags in order, then returns back to the flag the module was previously set to.</dd>
 >     <dt><code>press left</code> or <code>move left</code></dt>
 >     <dd>Presses the 'move left' button.</dd>
 >     <dt><code>press right</code> or <code>move right</code></dt>
 >     <dd>Presses the 'move right' button.</dd>
+>     <dt><code>set [position]</code></dt>
+>     <dd>Moves to the flag at the given position (1 is the first flag).</dd>
 >     <dt><code>press ok</code></dt>
 >     <dd>Presses the 'ok' button.</dd>
 > </dl>
