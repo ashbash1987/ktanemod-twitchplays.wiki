@@ -392,7 +392,7 @@ This page lists the Twitch commands currently supported by modded KTANE modules.
 
 ## Piano Keys
 > <dl>
->     <dt><code>press [keys]</code></dt>
+>     <dt><code>press [keys]</code> or <code>play [keys]</code></dt>
 >     <dd>Presses the specified keys, separated by spaces. Each key consists of at least one character and at most two characters; the required character is the note letter (one of <code>A</code>, <code>B</code>, <code>C</code>, <code>D</code>, <code>E</code>, <code>F</code>, or <code>G</code>); the optional second character is the accidental (one of <code>#</code>, <code>b</code>, <code>♯</code>, or <code>♭</code>)</dd>
 > </dl>
 
